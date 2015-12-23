@@ -1,7 +1,7 @@
 **All permissions are ```essentials.command.<command_name>```**
 
 | Command | Aliases | Description
-| :-------------: |:-------:|:-----------:|
+| :------- |:----------------|:-----------|
 |respawnzombies||Respawn zombies|
 |respawnanimals||Respawn animals|
 |reply|r|Reply an message|
