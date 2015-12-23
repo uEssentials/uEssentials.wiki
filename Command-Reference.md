@@ -1,4 +1,4 @@
-**All permissions are ```essentials.command.<command_name>```**
+**Permission ```essentials.command.<command_name>```**
 
 **Arguments: ```<optional> [required]```**
 
@@ -6,38 +6,38 @@
 
 | Command | Aliases | Arguments|            Description
 | :------- |:-----------|:-----------|:-----------|
-|respawnzombies|None|None|Respawn zombies
-|respawnanimals|None|None|Respawn animals
-|reply|r|\[message\]|Reply an message
-|clearinventory|ci|\<player\>|None
-|spy|None|None|Toggle spy mode
-|vote|None|\[yes/no\] \[poll_name\]|Vote in an poll
-|repairvehicle|repairveh|\<all\>|Repair current/all vehicle
-|refuelvehicle|None|\<all\>|Refuel current/all vehicle
-|experience|exp,xp|\[amount\] \<target\>|Give experience to you/target
-|kits|None|None|View kit list
-|kit|None|\[kit_name\] \<player\>|Get an kit
-|maxskills|None|\<overpower\[true\|false\]\> \<player\>|Max level to all skills
-|id|None|None|View item id
-|repair|fix|\[all/hand\]|Repair items
-|sudo|None|\[player/*console*\]|Make player or console execute an command
-|back|ret,return|None|Return to position of your death.
-|essentials|ess,?,uessentials|None|View plugin informations.
-|killzombies|clearzombies|None|Kill all zombies
-|tell|msg,pm|\[player\] \[message\]|Send private message to an player
-|position|pos,coords|\<player\>|View your/another player location.
-|resetplayer|None|\[player/playerid\]|Reset all player data.
-|setwarp|None|\[warp_name\] \<x\> \<y\> \<z\>|Set an warp.
-|ping|None|\<player\>|View your/another player ping
-|poll|None|\[start/stop/list/info\]|Start/Stop an poll
-|kill|None|\[player\]|Kill an player
-|delwarp|deletewarp,removewarp,remwarp|\[warp_name\]|Delete an warp
-|freeze|None|\[player/all\]|Freeze an player
-|warp|None|\[warp_name\]|Teleport to an warp.
-|warps|None|None|View warp list
-|tpall|None|\[player/position\]|Teleport all players to an player/position
-|online|None|None|View player count.
-|kickall|None|\<reason\>|Kick all players
-|shutdown|s|\<reason\>|Shutdown server
-|unfreeze|None|\[player/*\]|Unfreeze an player (* for all)
-|spawnitem|dropitem|\[id\] \<amount\> \<x\> \<y\> \<z\>|Spawn an item at an position
+|respawnzombies|Respawn zombies|None|None
+|respawnanimals|Respawn animals|None|None
+|reply|Reply an message|r|\[message\]
+|clearinventory|None|ci|\<player\>
+|spy|Toggle spy mode|None|None
+|vote|Vote in an poll|None|\[yes/no\] \[poll_name\]
+|repairvehicle|Repair current/all vehicle|repairveh|\<all\>
+|refuelvehicle|Refuel current/all vehicle|None|\<all\>
+|experience|Give experience to you/target|exp,xp|\[amount\] \<target\>
+|kits|View kit list|None|None
+|kit|Get an kit|None|\[kit_name\] \<player\>
+|maxskills|Max level to all skills|None|\<overpower\[true|false\]\> \<player\>
+|id|View item id|None|None
+|repair|Repair items|fix|\[all/hand\]
+|sudo|Make player or console execute an command|None|\[player/*console*\]
+|back|Return to position of your death.|ret,return|None
+|essentials|View plugin informations.|ess,?,uessentials|None
+|killzombies|Kill all zombies|clearzombies|None
+|tell|Send private message to an player|msg,pm|\[player\] \[message\]
+|position|View your/another player location.|pos,coords|\<player\>
+|resetplayer|Reset all player data.|None|\[player/playerid\]
+|setwarp|Set an warp.|None|\[warp_name\] \<x\> \<y\> \<z\>
+|ping|View your/another player ping|None|\<player\>
+|poll|Start/Stop an poll|None|\[start/stop/list/info\]
+|kill|Kill an player|None|\[player\]
+|delwarp|Delete an warp|deletewarp,removewarp,remwarp|\[warp_name\]
+|freeze|Freeze an player|None|\[player/all\]
+|warp|Teleport to an warp.|None|\[warp_name\]
+|warps|View warp list|None|None
+|tpall|Teleport all players to an player/position|None|\[player/position\]
+|online|View player count.|None|None
+|kickall|Kick all players|None|\<reason\>
+|shutdown|Shutdown server|s|\<reason\>
+|unfreeze|Unfreeze an player (* for all)|None|\[player/*\]
+|spawnitem|Spawn an item at an position|dropitem|\[id\] \<amount\> \<x\> \<y\> \<z\>
