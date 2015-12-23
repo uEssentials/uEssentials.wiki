@@ -4,7 +4,7 @@
 
 ---
 
-| Command | Aliases | Arguments|            Description
+| Command | Description| Aliases| Arguments
 | :------- |:-----------|:-----------|:-----------|
 |respawnzombies|Respawn zombies|None|None
 |respawnanimals|Respawn animals|None|None
