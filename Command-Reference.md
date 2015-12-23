@@ -4,8 +4,8 @@
 
 ---
 
-| Command              | Description | Aliases | Arguments
-| -------             |-----|------|-----------|
+| Command| Description | Aliases | Arguments
+| ------- | ------- | ------- | ------- |
 |respawnzombies        |Respawn zombies|None|None
 |respawnanimals|Respawn animals|None|None
 |reply|Reply an message|r|\[message\]
@@ -31,7 +31,7 @@
 |ping|View your/another player ping|None|\<player\>
 |poll|Start/Stop an poll|None|\[start/stop/list/info\]
 |kill|Kill an player|None|\[player\]
-|delwarp|Delete an warp|deletewarp,removewarp,remwarp|\[warp_name\]
+|delwarp|Delete an warp|deletewarp, removewarp, remwarp|\[warp_name\]
 |freeze|Freeze an player|None|\[player/all\]
 |warp|Teleport to an warp.|None|\[warp_name\]
 |warps|View warp list|None|None
