@@ -38,7 +38,7 @@
       }
     ],
     "Cooldown": 120,             // Cooldown (in seconds)
-    "ResetCooldownWhenDie": true // Determine if the current cooldown will be 'removed' when player die
-  }
+    "ResetCooldownWhenDie": true // Determine if the current cooldown will be 
+  }                              // 'removed' when player die
 ]
 ```
