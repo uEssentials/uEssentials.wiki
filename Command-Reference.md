@@ -31,7 +31,6 @@
 |freeze||Freeze an player|
 |warp||Teleport to an warp.|
 |warps||View warp list|
-|test||None|
 |tpall||Teleport all players to an player/position|
 |online||View player count.|
 |kickall||Kick all players|
