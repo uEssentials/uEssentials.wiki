@@ -12,7 +12,7 @@
 |refuelvehicle||Refuel current/all vehicle|
 |experience|exp, xp|Give experience to you/target|
 |kits||View kit list|
-|kit|||
+|kit||Get an kit|
 |maxskills|maxskill|Max level to all skills|
 |id||View item id|
 |repair|fix|Repair items|
