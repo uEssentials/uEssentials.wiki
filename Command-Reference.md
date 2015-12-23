@@ -4,9 +4,9 @@
 
 ---
 
-| Command | Description | Aliases | Arguments
-| :------- |:-----|:-----------|:-----------|
-|respawnzombies|Respawn zombies|None|None
+| Command              | Description | Aliases | Arguments
+| -------             |-----|------|-----------|
+|respawnzombies        |Respawn zombies|None|None
 |respawnanimals|Respawn animals|None|None
 |reply|Reply an message|r|\[message\]
 |clearinventory|None|ci|\<player\>
