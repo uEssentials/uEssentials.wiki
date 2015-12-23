@@ -1,0 +1,44 @@
+```java
+[
+  {
+    "Name": "default",         // kit name
+    "Items": [                 // items
+      {
+        "Id": 16,              // Id of item
+        "Durability": 100,     // Durability of item, if not present, it set to 100
+        "Amount": 1            // Amount of item, if not present, it set to 1
+      },
+      {
+        "Id": 2,
+        "Durability": 100,
+        "Amount": 2
+      },
+      {                        // Example of Weaapon item, you can also add Tatical
+        "Barrel": {            // The valid attachments are: Barrel, Sight, Tatical, Grip & Magazine
+          "AttachmentId": 7,
+          "Durability": 100
+        },
+        "Sight": {
+          "AttachmentId": 146,
+          "Durability": 100
+        },
+        "Grip": {
+          "AttachmentId": 8,
+          "Durability": 100
+        },
+        "Magazine": {
+          "AttachmentId": 17,
+          "Durability": 100
+        },
+        "FireMode": "AUTO",    // The valid firemodes are: AUTO, SAFETY & SEMI
+        "Ammo": 30,
+        "Id": 4,
+        "Durability": 100,
+        "Amount": 1
+      }
+    ],
+    "Cooldown": 120,             // Cooldown (in seconds)
+    "ResetCooldownWhenDie": true // Determine if the current cooldown will be 'removed' when player die
+  }
+]
+```
