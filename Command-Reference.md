@@ -1,0 +1,2 @@
+| Command | Aliases | Permission | Description
+| ------------- |:-------------:| -----:|:-------------:|
