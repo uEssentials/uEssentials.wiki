@@ -4,8 +4,8 @@
 
 ---
 
-| Command | Description| Aliases| Arguments
-| :------- |:-----------|:-----------|:-----------|
+| Command | Description | Aliases | Arguments
+| :------- |:-----|:-----------|:-----------|
 |respawnzombies|Respawn zombies|None|None
 |respawnanimals|Respawn animals|None|None
 |reply|Reply an message|r|\[message\]
