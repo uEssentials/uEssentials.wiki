@@ -1,5 +1,5 @@
 | Command | Aliases | Permission | Description
-| ------------- |:-------------:| :-----:|:-------------:|
+| :-------------: |:----:| :--------:|:-----------:|
 |respawnzombies||essentials.command.respawnzombies|Respawn zombies|
 |respawnanimals||essentials.command.respawnanimals|Respawn animals|
 |reply|r|essentials.command.reply|Reply an message|
