@@ -1,4 +1,6 @@
-**Permission ```essentials.command.<command_name>```**
+**Commands permission ```essentials.command.<command_name>```**
+
+**More permissions here: https://github.com/uEssentials/uEssentials/wiki/Permissions-Reference**
 
 **Arguments: ```<optional> [required]```**
 
