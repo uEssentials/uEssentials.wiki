@@ -13,7 +13,7 @@
         "Durability": 100,
         "Amount": 2
       },
-      {                        // Example of Weaapon item, you can also add Tatical
+      {                        // Example of Weapon item, you can also add Tatical
         "Barrel": {            // The valid attachments are: Barrel, Sight, Tatical, 
           "AttachmentId": 7,   // Grip & Magazine
           "Durability": 100
