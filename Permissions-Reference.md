@@ -2,15 +2,13 @@
 
 
 - essentials.kit.\<kit_name\>
-- essentials.kit.\<kit_name\>.other // allow to give kit to another player
-- essentials.kits.bypasscooldown
-- essentials.warp.\<warp_name\>
-- essentials.warps.bypasscooldown
-- essentials.back
-- essentials.spy
-- essentials.antispam.bypass
-- essentials.command.poll.start
-- essentials.command.poll.stop
-- essentials.command.poll.list
-- essentials.command.poll.info
-- essentials.keepskill.\<skill\>
+- essentials.kit.\<kit_name\>.other  // allow to give kit to another player
+- essentials.kits.bypasscooldown     // Allow to bypass kit cooldown
+- essentials.warp.\<warp_name\>      // Allow to use an specific warp
+- essentials.warps.bypasscooldown    // Allow to bypass warp cooldown
+- essentials.antispam.bypass         // Allow to bypass anti-spam
+- essentials.command.poll.start      // Allow to use /poll start
+- essentials.command.poll.stop       // Allow to use /poll stop
+- essentials.command.poll.list       // Allow to use /poll list
+- essentials.command.poll.info       // Allow to use /poll info
+- essentials.keepskill.\<skill\>     // Keep skill when die
