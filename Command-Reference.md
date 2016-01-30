@@ -8,6 +8,7 @@
 
 | Command | Description | Aliases | Arguments
 | ------- | ------- | ------- | ------- |
+boom|Create an explosion at player/position|None|\[player/x,y,z\]
 respawnzombies|Respawn zombies|None|None
 respawnanimals|Respawn animals|None|None
 reply|Reply an message|r|\[message\]
