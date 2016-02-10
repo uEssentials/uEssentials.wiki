@@ -1,7 +1,7 @@
 ## Some permissions
 
 
-- essentials.\<command_name\>        // Allow to use an specific command
+- essentials.command.\<command_name\>        // Allow to use an specific command
 - essentials.kit.\<kit_name\>        // Allow to use an specific kit
 - essentials.kit.\<kit_name\>.other  // allow to give kit to another player
 - essentials.kits.bypasscooldown     // Allow to bypass kit cooldown
