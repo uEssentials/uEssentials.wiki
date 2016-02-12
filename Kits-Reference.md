@@ -1,3 +1,7 @@
+Consider using this site to check if your configuration is valid. http://www.jsonschemavalidator.net/
+
+---
+
 ```java
 [
   {
