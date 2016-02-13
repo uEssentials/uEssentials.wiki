@@ -1,0 +1,37 @@
+```java
+{
+  "Locale": "en",
+  "PrivateMessageFormat": "(From {0}): {1}",
+  "UnfreezeOnDeath": true,
+  "UnfreezeOnQuit": true,
+  "EnableUnknownMessage": true,
+  "AdminBypassWarpCooldown": true,
+  "PerWarpPermission": true,
+  "WarpCooldown": 5,
+  "EnableJoinLeaveMessage": true,
+  "EnablePollRunningMessage": true,
+  "PollRunningMessageCooldown": 20,
+  "AntiSpam": {
+    "Enabled": true,
+    "Interval": 3
+  },
+  "Updater": {
+    "CheckUpdates": true,
+    "DownloadLatest": true
+  },
+  "AutoAnnouncer": {
+    "MessageInterval": 30,
+    "RandomMessages": false,
+    "Enabled": false,
+    "Messages": [
+      "<cyan>You can see kits by typing /kits, and to get a kit by typing /kit <name>",
+      "<red>Messaage 1",
+      "<green>Message 2",
+      "<blue>Message 3",
+      "<yellow>Message 4",
+      "<purple>Message 5"
+    ]
+  },
+  "DisabledCommands": []
+}
+```
