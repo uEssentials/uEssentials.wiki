@@ -32,6 +32,14 @@
       "<purple>Message 5"
     ]
   },
+  /*
+     Disable commands that you don't want use. For example, kits.
+     
+     "DisabledCommands": [
+         "kits",
+         "kit"
+     ]
+  */
   "DisabledCommands": []
 }
 ```
