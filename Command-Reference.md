@@ -53,3 +53,5 @@ ascend|Ascend X "meters".|asc|\[amount\]
 descend|Descend X "meters".|desc|\[amount\]
 clear|Clear things|None|-i = items, -v = vehicles
 item|None|i|\[item\] \<amount\> or \[player\|all\] \[item\] \[amount\]
+createkit|Creates a kit based on items in inventory|ckit| [Name][Cooldown][resetcooldown[True/False]]
+sucide|Kills you|none|none
