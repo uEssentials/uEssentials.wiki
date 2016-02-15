@@ -1,5 +1,5 @@
 ## Welcome to the uEssentials wiki!
 
 
-| [Command Reference](https://github.com/uEssentials/uEssentials/wiki/Command-Reference) | [Module Reference](https://github.com/uEssentials/uEssentials/wiki/Module-Reference) | [Permissions Reference](https://github.com/uEssentials/uEssentials/wiki/Permissions-Reference) |[Kits Reference](https://github.com/uEssentials/uEssentials/wiki/Kits-Reference) |
+| [Commands](https://github.com/uEssentials/uEssentials/wiki/Command-Reference) | [FAQ](https://github.com/uEssentials/uEssentials/wiki/FAQ) | [Permissions Reference](https://github.com/uEssentials/uEssentials/wiki/Permissions-Reference) |[Kits](https://github.com/uEssentials/uEssentials/wiki/Kits-Reference) |
 | ---------- |:----------:|:----------:|:----------:|
