@@ -13,3 +13,4 @@
 - essentials.command.poll.list       // Allow to use /poll list
 - essentials.command.poll.info       // Allow to use /poll info
 - essentials.keepskill.\<skill\>     // Keep skill when die
+- essentials.reload // Allow to use /ess reload
