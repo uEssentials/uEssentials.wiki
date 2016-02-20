@@ -17,8 +17,8 @@ Consider using this site to check if your configuration is valid. http://www.jso
         "Durability": 100,
         "Amount": 2
       },
-      {                        // Example of Weapon item, you can also add Tatical
-        "Barrel": {            // The valid attachments are: Barrel, Sight, Tatical, 
+      {                        // Example of Weapon item, you can also add Tactical
+        "Barrel": {            // The valid attachments are: Barrel, Sight, Tactical, 
           "AttachmentId": 7,   // Grip & Magazine
           "Durability": 100
         },
