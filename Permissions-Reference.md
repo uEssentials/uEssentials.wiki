@@ -18,5 +18,5 @@ essentials.command.clearinventory.other | Allow to use /clearinventory \<player\
 essentials.command.maxskills.other | Allow to use /maxskills ... \<player\>
 essentials.command.repairvehicle.all | Allow to use /repairvehicle all
 essentials.command.refuelvehicle.all | Allow to use /refuelvehicle all
-essentials.keepskill.\<skill\>     | Keep skill when die
+essentials.keepskill.\<skill\>     | Allow to keep an [skill](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt) when die
 essentials.reload | Allow to use /ess reload
