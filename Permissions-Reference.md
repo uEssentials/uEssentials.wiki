@@ -15,3 +15,8 @@
 - essentials.command.poll.info       // Allow to use /poll info
 - essentials.keepskill.\<skill\>     // Keep skill when die
 - essentials.reload // Allow to use /ess reload
+
+- essentials.command.clearinventory.other // Allow to use /clearinventory \<player\>
+- essentials.command.maxskills.other // Allow to use /maxskills ... \<player\>
+- essentials.command.repairvehicle.all // Allow to use /repairvehicle all
+- essentials.command.refuelvehicle.all // Allow to use /refuelvehicle all
