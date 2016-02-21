@@ -8,10 +8,10 @@ Consider using this site to check if your configuration is valid. http://www.jso
     "Name": "default",         // kit name
     "Items": [                 // items
       {
-        "Xp": 200             // Xp item
+        "Xp": 200              // Xp item
       },      
       {
-        "Vehicle": 92         // Vehicle item
+        "Vehicle": 92          // Vehicle item
       },
       {
         "Id": 16,              // Id of item
