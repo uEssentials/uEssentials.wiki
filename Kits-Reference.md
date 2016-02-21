@@ -8,6 +8,12 @@ Consider using this site to check if your configuration is valid. http://www.jso
     "Name": "default",         // kit name
     "Items": [                 // items
       {
+        "Xp": 200             // Xp item
+      },      
+      {
+        "Vehicle": 92         // Vehicle item
+      },
+      {
         "Id": 16,              // Id of item
         "Durability": 100,     // Durability of item, if not present, it set to 100
         "Amount": 1            // Amount of item, if not present, it set to 1
