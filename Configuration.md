@@ -2,6 +2,7 @@
 {
   "Locale": "en",
   "PrivateMessageFormat": "(From {0}): {1}",
+  "PrivateMessageFormat2": "(To {0}): {1}",
   "UnfreezeOnDeath": true,
   "UnfreezeOnQuit": true,
   "EnableUnknownMessage": true,
@@ -17,7 +18,13 @@
   },
   "Updater": {
     "CheckUpdates": true,
-    "DownloadLatest": true
+    "DownloadLatest": true,
+    "AlertOnJoin": true
+  },
+  "HomeCommand": {
+    "Cooldown": 30,
+    "Delay": 5,
+    "CancelWhenMove": true
   },
   "AutoAnnouncer": {
     "MessageInterval": 30,
