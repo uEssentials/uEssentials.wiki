@@ -44,7 +44,7 @@ Consider using this site to check if your configuration is valid. http://www.jso
           "AttachmentId": 151,
           "Durability": 100
         },
-        "FireMode": "AUTO",    // The valid firemodes are: AUTO, SAFETY, BURST & SEMI
+        "FireMode": "BURST",    // The valid firemodes are: AUTO, SAFETY, BURST & SEMI
         "Ammo": 30,
         "Id": 4,
         "Durability": 100,
