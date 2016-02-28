@@ -6,8 +6,6 @@ essentials.command.\<command_name\> | Allow to use an specific command
 essentials.kit.\<kit_name\>        | Allow to use an specific kit
 essentials.kit.\<kit_name\>.other  | allow to give kit to another player
 essentials.kits.bypasscooldown     | Allow to bypass kit cooldown
-essentials.command.kit             | Allow to use /kit Command
-essentials.command.Kits            | Allow to use /kits command
 essentials.home.bypasscooldown     | Allow to bypass home cooldown/delay
 essentials.warp.\<warp_name\>      | Allow to use an specific warp
 essentials.warps.bypasscooldown    | Allow to bypass warp cooldown
@@ -24,5 +22,3 @@ essentials.keepskill.\<[skill](https://gist.githubusercontent.com/leonardosnt/19
 essentials.reload | Allow to use /ess reload
 essentials.command.* | Allows all commands
 essentials.kit.*     | Allows all kits
-essentials.command.createkit | Allows creation of kits
-essentials.command.respawnitems | Allows to respawn items
