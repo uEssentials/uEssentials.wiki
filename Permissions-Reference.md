@@ -12,7 +12,7 @@ essentials.bypass.homecooldown | Allows bypass of home cooldown
 essentials.kit.\<kit_name\>.other  | Allow to give kit to another player
 essentials.warp.\<warp_name\>      | Allow to use an specific warp
 essentials.bypass.warpcooldown | Allows bypass of warp cooldown
-essentials.antispam.bypass         | Allow to bypass anti-spam
+essentials.bypass.antispam | Allows Bypass of anti-spam feature
 essentials.command.poll.start      | Allow to use /poll start
 essentials.command.poll.stop       | Allow to use /poll stop
 essentials.command.poll.list       | Allow to use /poll list
@@ -25,4 +25,3 @@ essentials.keepskill.\<[skill](https://gist.githubusercontent.com/leonardosnt/19
 essentials.reload | Allow to use /ess reload
 essentials.command.* | Allows all commands
 essentials.kit.*     | Allows all kits
-essentials.bypass.antispam | Allows Bypass of anti-spam feature
