@@ -22,3 +22,7 @@ essentials.keepskill.\<[skill](https://gist.githubusercontent.com/leonardosnt/19
 essentials.reload | Allow to use /ess reload
 essentials.command.* | Allows all commands
 essentials.kit.*     | Allows all kits
+essentials.bypass.antispam | Allows Bypass of anti-spam feature
+essentials.bypass.homecooldown | Allows bypass of home cooldown
+essentials.bypass.kitcooldown  | Allows bypass of kit cooldown
+essentials.bypass.warpcooldown | Allows bypass of warp cooldown
