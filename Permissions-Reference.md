@@ -3,12 +3,15 @@
 | Permission| Description
 | ------- | -------
 essentials.command.\<command_name\> | Allow to use an specific command
+essentials.command.* | Allows all commands
+essentials.kit.* | Allows all kits
 essentials.kit.\<kit_name\>        | Allow to use an specific kit
-essentials.kit.\<kit_name\>.other  | allow to give kit to another player
-essentials.kits.bypasscooldown     | Allow to bypass kit cooldown
-essentials.home.bypasscooldown     | Allow to bypass home cooldown/delay
+essentials.bypass.kitcooldown  | Allows bypass of kit cooldown
+essentials.command.home | Allows players to use home command
+essentials.bypass.homecooldown | Allows bypass of home cooldown
+essentials.kit.\<kit_name\>.other  | Allow to give kit to another player
 essentials.warp.\<warp_name\>      | Allow to use an specific warp
-essentials.warps.bypasscooldown    | Allow to bypass warp cooldown
+essentials.bypass.warpcooldown | Allows bypass of warp cooldown
 essentials.antispam.bypass         | Allow to bypass anti-spam
 essentials.command.poll.start      | Allow to use /poll start
 essentials.command.poll.stop       | Allow to use /poll stop
@@ -23,6 +26,3 @@ essentials.reload | Allow to use /ess reload
 essentials.command.* | Allows all commands
 essentials.kit.*     | Allows all kits
 essentials.bypass.antispam | Allows Bypass of anti-spam feature
-essentials.bypass.homecooldown | Allows bypass of home cooldown
-essentials.bypass.kitcooldown  | Allows bypass of kit cooldown
-essentials.bypass.warpcooldown | Allows bypass of warp cooldown
