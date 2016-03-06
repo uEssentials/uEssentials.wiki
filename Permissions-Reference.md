@@ -6,13 +6,14 @@ essentials.command.\<command_name\> | Allow to use an specific command
 essentials.command.* | Allows all commands
 essentials.kit.* | Allows all kits
 essentials.kit.\<kit_name\>        | Allow to use an specific kit
-essentials.bypass.kitcooldown  | Allows bypass of kit cooldown
 essentials.command.home | Allows players to use home command
-essentials.bypass.homecooldown | Allows bypass of home cooldown
 essentials.kit.\<kit_name\>.other  | Allow to give kit to another player
 essentials.warp.\<warp_name\>      | Allow to use an specific warp
+essentials.bypass.kitcooldown  | Allows bypass of kit cooldown
+essentials.bypass.homecooldown | Allows bypass of home cooldown
 essentials.bypass.warpcooldown | Allows bypass of warp cooldown
 essentials.bypass.antispam | Allows Bypass of anti-spam feature
+essentials.bypass.itemlimit | Allows to bypass /item amount limit.
 essentials.command.poll.start      | Allow to use /poll start
 essentials.command.poll.stop       | Allow to use /poll stop
 essentials.command.poll.list       | Allow to use /poll list
