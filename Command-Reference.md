@@ -42,7 +42,7 @@ warps|View available warps|None|None
 tpall|Teleport all players to an player/position|None|\[player/position\]
 online|View the number of online players|None|None
 kickall|Kick all players|None|\<reason\>
-shutdown|Shutdown server|s|\<reason\>
+shutdown|Shutdown server|None|\<reason\>
 unfreeze|Unfreeze an player/all|None|\[player/*\]
 spawnitem|Spawn an item at given position|dropitem|\[item\] \<amount\> \<x\> \<y\> \<z\>
 ascend|Ascend X "meters".|asc|\[amount\]
@@ -55,4 +55,4 @@ vehiclefeatures|Vehicle features|vehfeatures, vf|\[autorefuel \| autorepair\] \[
 spy|Toggle spy mode|None|None
 suicide|Kill yourself|None|None
 home|None|h|None
-createkit|None|ckit|\[name\] \[cooldown\] \[resetCooldownWhenDie\[true or false\]\]
+createkit|None|ckit|\[name\] \[cooldown\]
