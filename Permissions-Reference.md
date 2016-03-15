@@ -7,7 +7,7 @@ Please note that this page is under construction, and so this is **_NOT_** yet a
 | Permission				| Description
 | -------				| -------
 essentials.command.*			| Allow use of all commands.
-essentials.command.\<command_name\>	| Allow use of a specific command.
+essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki/Command-Reference)	| Allow use of a specific command.
 essentials.command.home			| Allow use of the `/home` command.
 essentials.command.item			| Allow use of the `/item` command.
 essentials.command.kits			| Allow use of the `/kits` command.
