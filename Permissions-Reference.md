@@ -8,8 +8,9 @@ Please note that this page is under construction, and so this is **_NOT_** yet a
 | -------				| -------
 essentials.command.*			| Allow use of all commands.
 essentials.command.\<command_name\>	| Allow use of a specific command.
-essentials.command.home			| Allow use of `/home` command.
-essentials.command.kits			| Allow use of `/kits` command.
+essentials.command.home			| Allow use of the `/home` command.
+essentials.command.item			| Allow use of the `/item` command.
+essentials.command.kits			| Allow use of the `/kits` command.
 
  
  
@@ -22,6 +23,7 @@ essentials.command.poll.stop		| Allow use of `/poll stop`.
 essentials.command.poll.list		| Allow use of `/poll list`.
 essentials.command.poll.info		| Allow use of `/poll info`.
 essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
+essentials.command.item.other		| Allow use of `/item <player>`.
 essentials.command.maxskills.other	| Allow use of `/maxskills ... <player>`.
 essentials.command.refuelvehicle.all	| Allow use of `/refuelvehicle all`.
 essentials.command.repairvehicle.all	| Allow use of `/repairvehicle all`.
