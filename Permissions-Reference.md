@@ -3,8 +3,6 @@
 | Permission| Description
 | ------- | -------
 essentials.command.\<command_name\> | Allow to use an specific command
-essentials.command.* | Allows all commands
-essentials.kit.* | Allows all kits
 essentials.kit.\<kit_name\>        | Allow to use an specific kit
 essentials.command.home | Allows players to use home command
 essentials.kit.\<kit_name\>.other  | Allow to give kit to another player
