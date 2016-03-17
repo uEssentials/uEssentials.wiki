@@ -52,7 +52,7 @@ essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/
 
  
  
-## Not Yet Implemented
+## Bypass
 
 | Permission				| Description
 | -------				| -------
