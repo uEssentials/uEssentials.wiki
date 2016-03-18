@@ -4,53 +4,54 @@ Please note that this page is under construction, and so this is **_NOT_** yet a
  
 ## General Commands
 
-| Permission				| Description
-| -------				| -------
-essentials.command.*			| Allow use of all commands.
-essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki/Command-Reference)	| Allow use of a specific command.
+| Overall					|  
+| :------					| -------
+  essentials.command.*			| Allow use of all commands.
+  essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki/Command-Reference)	| Allow use of a specific command.
 
- 
- 
-## Sub-Commands
-
-| Permission				| Description
-| -------				| -------
-essentials.command.clear.items          | Allow use of `/clear i`.
-essentials.command.clear.vehicles       | Allow use of `/clear v`.
-essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
-essentials.command.dropkit.other	| Allow use of `/dropkit <player>`.
-essentials.command.item.other		| Allow use of `/item <player>`.
-essentials.command.maxskills.other	| Allow use of `/maxskills ... <player>`.
-essentials.command.poll.info		| Allow use of `/poll info`.
-essentials.command.poll.list		| Allow use of `/poll list`.
-essentials.command.poll.start		| Allow use of `/poll start`.
-essentials.command.poll.stop		| Allow use of `/poll stop`.
-essentials.command.refuelvehicle.all	| Allow use of `/refuelvehicle all`.
-essentials.command.repairvehicle.all	| Allow use of `/repairvehicle all`.
+| Sub-Commands					|  
+| :------					| -------
+  essentials.command.poll.info		| Allow use of `/poll info`.
+  essentials.command.poll.list		| Allow use of `/poll list`.
+  essentials.command.poll.start		| Allow use of `/poll start`.
+  essentials.command.poll.stop		| Allow use of `/poll stop`.
 
  
  
 ## Special Cases
 
-| Permission				| Description
-| -------				| -------
-essentials.reload			| Allow use of `/ess reload` to reload the Essentials plugin.
-essentials.kit.*			| Allow use of all kits.
-essentials.kit.\<kit_name\>		| Allow use of a specific kit.
-essentials.kit.\<kit_name\>.other	| Allow giving a specific kit to another player.
-essentials.warp.\<warp_name\>		| Allow use of a specific warp.
+| Plugin Admin					|  
+| :------					| -------
+  essentials.reload				| Allow use of `/essentials reload` to reload the Essentials plugin.
 
- 
- 
-## Passive Abilities
+| Affecting the World				|  
+| :------					| -------
+  essentials.command.clear.items		| Allow use of `/clear i`.
+  essentials.command.clear.vehicles		| Allow use of `/clear v`.
+  essentials.command.refuelvehicle.all		| Allow use of `/refuelvehicle all`.
+  essentials.command.repairvehicle.all		| Allow use of `/repairvehicle all`.
 
-| Permission				| Description
-| -------				| -------
-essentials.bypass.*			| Bypass everything.
-essentials.bypass.antispam		| Bypass the anti-spam feature; chat as fast as you want.
-essentials.bypass.homecooldown		| Bypass the `/home` cooldown; no waiting for the teleport.
-essentials.bypass.itemlimit		| Bypass `/item` amounts; spawn as many items as you want.
-essentials.bypass.kitcooldown		| Bypass `/kit` cooldowns; use them as often as you want.
-essentials.bypass.warpcooldown		| Bypass `/warp` cooldowns; no waiting for the teleport.
-essentials.keepskill.*			| Prevents player from losing any skills.
-essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt)				| Prevents player from losing a specific skill.
+| Affecting Other Players			|  
+| :------					| -------
+  essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
+  essentials.command.dropkit.other		| Allow use of `/dropkit <player>`.
+  essentials.command.item.other			| Allow use of `/item <player>`.
+  essentials.command.maxskills.other		| Allow use of `/maxskills ... <player>`.
+
+| Custom Access					|  
+| :------					| -------
+  essentials.kit.*				| Allow use of all kits.
+  essentials.kit.\<kit_name\>			| Allow use of a specific kit.
+  essentials.kit.\<kit_name\>.other		| Allow giving a specific kit to another player.
+  essentials.warp.\<warp_name\>			| Allow use of a specific warp.
+
+| Passive Abilities				|  
+| :------					| -------
+  essentials.bypass.*				| Bypass everything.
+  essentials.bypass.antispam			| Bypass the anti-spam feature; chat as fast as you want.
+  essentials.bypass.homecooldown		| Bypass the `/home` cooldown; no waiting for the teleport.
+  essentials.bypass.itemlimit			| Bypass `/item` amount limits; spawn as much as you want.
+  essentials.bypass.kitcooldown			| Bypass `/kit` cooldowns; use as often as you want.
+  essentials.bypass.warpcooldown		| Bypass `/warp` cooldowns; no waiting for the teleport.
+  essentials.keepskill.*			| Prevents player from losing any skills.
+  essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt)	| Prevents player from losing a specific skill.
