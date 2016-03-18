@@ -15,15 +15,16 @@ essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki
 
 | Permission				| Description
 | -------				| -------
-essentials.command.poll.start		| Allow use of `/poll start`.
-essentials.command.poll.stop		| Allow use of `/poll stop`.
-essentials.command.poll.list		| Allow use of `/poll list`.
-essentials.command.poll.info		| Allow use of `/poll info`.
-essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
-essentials.command.item.other		| Allow use of `/item <player>`.
 essentials.command.clear.items          | Allow use of `/clear i`.
 essentials.command.clear.vehicles       | Allow use of `/clear v`.
+essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
+essentials.command.dropkit.other	| Allow use of `/dropkit <player>`.
+essentials.command.item.other		| Allow use of `/item <player>`.
 essentials.command.maxskills.other	| Allow use of `/maxskills ... <player>`.
+essentials.command.poll.info		| Allow use of `/poll info`.
+essentials.command.poll.list		| Allow use of `/poll list`.
+essentials.command.poll.start		| Allow use of `/poll start`.
+essentials.command.poll.stop		| Allow use of `/poll stop`.
 essentials.command.refuelvehicle.all	| Allow use of `/refuelvehicle all`.
 essentials.command.repairvehicle.all	| Allow use of `/repairvehicle all`.
 
