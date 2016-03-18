@@ -1,7 +1,5 @@
-Please note that this page is under construction, and so this is **_NOT_** yet a complete list of all permissions.
+_Please note that this page is under construction; this list is not yet complete._
 
- 
- 
 ## General Commands
 
 | Overall					|  
