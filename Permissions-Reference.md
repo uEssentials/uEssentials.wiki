@@ -21,6 +21,8 @@ essentials.command.poll.list		| Allow use of `/poll list`.
 essentials.command.poll.info		| Allow use of `/poll info`.
 essentials.command.clearinventory.other	| Allow use of `/clearinventory <player>`.
 essentials.command.item.other		| Allow use of `/item <player>`.
+essentials.command.clear.items          | Allow use of `/clear i`.
+essentials.command.clear.vehicles       | Allow use of `/clear v`.
 essentials.command.maxskills.other	| Allow use of `/maxskills ... <player>`.
 essentials.command.refuelvehicle.all	| Allow use of `/refuelvehicle all`.
 essentials.command.repairvehicle.all	| Allow use of `/repairvehicle all`.
@@ -43,10 +45,6 @@ essentials.warp.\<warp_name\>		| Allow use of a specific warp.
 
 | Permission				| Description
 | -------				| -------
-essentials.antispam.bypass		| Bypass the anti-spam feature; chat as fast as you want.
-essentials.home.bypasscooldown		| Bypass the `/home` cooldown; no waiting for the teleport.
-essentials.kits.bypasscooldown		| Bypass `/kit` cooldowns; use them again as soon as you want.
-essentials.warps.bypasscooldown		| Bypass `/warp` cooldowns; no waiting for the teleport.
 essentials.keepskill.*			| Prevents player from losing any skills.
 essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt)				| Prevents player from losing a specific skill.
 
