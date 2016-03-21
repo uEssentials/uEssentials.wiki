@@ -12,6 +12,7 @@
   "EnableJoinLeaveMessage": true,
   "EnablePollRunningMessage": true,
   "PollRunningMessageCooldown": 20,
+  "ItemSpawnLimit": 10,
   "AntiSpam": {
     "Enabled": true,
     "Interval": 3
@@ -26,6 +27,19 @@
     "Delay": 5,
     "CancelWhenMove": true
   },
+  "WebKits": {
+    "Url": "",
+    "Enabled": false
+  },
+  "WebConfig": {
+    "Url": "",
+    "Enabled": false
+  },
+  "Kit": {
+    "ShowCost": true,
+    "ShowCostIfZero": false,
+    "CostFormat": "{0}({1}$)"
+  },
   "AutoAnnouncer": {
     "MessageInterval": 30,
     "RandomMessages": false,
@@ -39,6 +53,10 @@
       "<purple>Message 5"
     ]
   },
+  "EnabledSystems": [
+    "kits",
+    "warps"
+  ],
   /*
      Disable commands that you don't want use. For example, kits.
      
