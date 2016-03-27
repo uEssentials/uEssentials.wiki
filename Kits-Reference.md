@@ -8,6 +8,9 @@ Consider using this site to check if your configuration is valid. http://www.jso
     "Name": "default",         // kit name
     "Items": [                 // items
       {
+        "Money": 150.5         // Money item
+      },
+      {
         "Xp": 200              // Xp item
       },      
       {
