@@ -53,6 +53,25 @@
       "<purple>Message 5"
     ]
   },
+  "AutoCommands": {
+    "Commands": [
+      {
+        "Timer": 120,
+        "Commands": [
+          "say Be sure to drink your Ovaltine!/0/255/255",
+          "item * glue"
+        ]
+      },
+      {
+        "Timer": 900,
+        "Commands": [
+          "clear v",
+          "respawnvehicles"
+        ]
+      }
+    ],
+    "Enabled": false
+  },
   "EnabledSystems": [
     "kits",
     "warps"
