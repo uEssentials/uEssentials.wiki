@@ -57,6 +57,7 @@
     "Commands": [
       {
         "Timer": 120,
+        "RunOnce": false, //Determine if command will run one time.
         "Commands": [
           "say Be sure to drink your Ovaltine!/0/255/255",
           "item * glue"
