@@ -1,6 +1,6 @@
 ```java
 {
-  "Locale": "en",
+  "Locale": "en", // Supported locales (en, pt-br, es)
   "PrivateMessageFormat": "(From {0}): {1}",
   "PrivateMessageFormat2": "(To {0}): {1}",
   "UnfreezeOnDeath": true,
