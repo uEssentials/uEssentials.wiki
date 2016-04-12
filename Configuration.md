@@ -73,6 +73,8 @@
     ],
     "Enabled": false
   },
+  "GiveItemBlacklist": [],
+  "VehicleBlacklist": [],
   "EnabledSystems": [
     "kits",
     "warps"
