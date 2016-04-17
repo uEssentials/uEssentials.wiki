@@ -6,7 +6,7 @@ _Please note that this page is under construction; this list is not yet complete
 | :------					| -------
   essentials.command.*			| Allow use of all commands.
   essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki/Command-Reference)	| Allow use of a specific command.
-| essentials.textcommand.\<command\>            | Allow to use an specific text command.
+  essentials.textcommand.\<command\>            | Allow to use an specific text command.
 
 | Sub-Commands					|  
 | :------					| -------
