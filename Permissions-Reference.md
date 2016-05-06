@@ -14,6 +14,10 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.poll.list		| Allow use of `/poll list`.
   essentials.command.poll.start		| Allow use of `/poll start`.
   essentials.command.poll.stop		| Allow use of `/poll stop`.
+  essentials.command.tpa.accept		| Allow use of `/tpa accept`.
+  essentials.command.tpa.send		| Allow use of `/tpa send`.
+  essentials.command.tpa.cancel		| Allow use of `/tpa cancel`.
+  essentials.command.tpa.deny		| Allow use of `/tpa deny`.
 
  
  
