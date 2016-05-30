@@ -47,6 +47,8 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.kit.\<kit_name\>			| Allow use of a specific kit.
   essentials.kit.\<kit_name\>.other		| Allow giving a specific kit to another player.
   essentials.warp.\<warp_name\>			| Allow use of a specific warp.
+  essentials.command.itemfeatures.autorepair    | Allow use of `/itemfeatures autorepair`
+  essentials.command.itemfeatures.autoreload    | Allow use of `/itemfeatures autoreload`
 
 | Passive Abilities				|  
 | :------					| -------
