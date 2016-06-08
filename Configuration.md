@@ -4,14 +4,17 @@
   "PrivateMessageFormat": "(From {0}): {1}",
   "PrivateMessageFormat2": "(To {0}): {1}",
   "UnfreezeOnDeath": true,
-  "UnfreezeOnQuit": true,
+  "UnfreezeOnQuit": false,
   "EnableUnknownMessage": true,
+  "EnableTextCommands": true,
+  "EnableDeathMessages": true,
+  "EnableJoinLeaveMessage": true,
   "AdminBypassWarpCooldown": true,
   "PerWarpPermission": true,
   "WarpCooldown": 5,
-  "EnableJoinLeaveMessage": true,
   "EnablePollRunningMessage": true,
   "PollRunningMessageCooldown": 20,
+  "ServerFrameRate": -1,
   "ItemSpawnLimit": 10,
   "AntiSpam": {
     "Enabled": true,
@@ -38,7 +41,18 @@
   "Kit": {
     "ShowCost": true,
     "ShowCostIfZero": false,
-    "CostFormat": "{0}({1}$)"
+    "CostFormat": "{0}({1}{2})",
+    "GlobalCooldown": 0,
+    "ResetGlobalCooldownWhenDie": false
+  },
+  "Tpa": {
+    "ExpireDelay": 10,
+    "TeleportDelay": 5
+  },
+  "Economy": {
+    "UseXp": false,
+    "XpCurrency": "Xp",
+    "UconomyCurrency": "$"
   },
   "AutoAnnouncer": {
     "MessageInterval": 30,
@@ -56,14 +70,15 @@
   "AutoCommands": {
     "Commands": [
       {
+        "RunOnce": false,
         "Timer": 120,
-        "RunOnce": false, //Determine if command will run one time.
         "Commands": [
-          "say Be sure to drink your Ovaltine!/0/255/255",
+          "say \"Be sure to drink your Ovaltine!\" 0 255 255",
           "item * glue"
         ]
       },
       {
+        "RunOnce": false,
         "Timer": 900,
         "Commands": [
           "clear v",
