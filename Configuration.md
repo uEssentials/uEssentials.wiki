@@ -1,3 +1,6 @@
+**You can reload config using `/ess reload config`.**       
+**Some things need to restart the server.**
+
 ```java
 {
   "Locale": "en", // Supported locales (en, pt-br, es, ru)
