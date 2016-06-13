@@ -91,7 +91,13 @@
     ],
     "Enabled": false
   },
+  /*
+    Blacklist for /item & /dropitem
+  */
   "GiveItemBlacklist": [],
+  /*
+    Blacklist for /vehicle
+  */
   "VehicleBlacklist": [],
   "EnabledSystems": [
     "kits",
