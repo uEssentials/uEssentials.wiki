@@ -2,7 +2,7 @@
 
 **More permissions here: https://github.com/uEssentials/uEssentials/wiki/Permissions-Reference**
 
-**Arguments: ```<optional> [required]```**
+**Argument syntax: ```<optional> [required]```**
 
 ---
 
