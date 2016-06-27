@@ -88,8 +88,8 @@
 **Usage:** /tpa [player\|accept\|deny\|cancel]  
 **Permissions:**  
  \- `essentials.command.tpa`  
- \- `essentials.command.tpa.send`
- \- `essentials.command.tpa.cancel`    
+ \- `essentials.command.tpa.send`  
+ \- `essentials.command.tpa.cancel`  
  \- `essentials.command.tpa.accept`  
  \- `essentials.command.tpa.deny`  
 
