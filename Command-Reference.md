@@ -480,6 +480,7 @@
 **Usage:** /kit [kit_name] \<player \| \*\>  
 **Permissions:**  
  \- `essentials.command.kit`  
+ \- `essentials.kit.name`  **Allow use of an specific kit. (e.g essentials.kit.sniper)**  
 
 ---
 **Name:** editkit  
