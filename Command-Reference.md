@@ -1,5 +1,6 @@
 **Argument syntax: ```<optional> [required]```**
 
+
 ---
 **Name:** home  
 **Description:** Teleport to your bed.  
