@@ -1,4 +1,6 @@
 * [Permissions](Permissions-Reference)
+* [Configuration](Configuration)
+* [Kits](Kits-Reference)
 * [Commands](Command-Reference)
  * [Home](Command-Reference#home)
  * [Jump](Command-Reference#jump)
