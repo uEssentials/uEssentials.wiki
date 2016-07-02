@@ -1,5 +1,5 @@
 ### Commands:
-* [Home](#home)
+* [Home](Command-Reference#home)
 * [Jump](#jump)
 * [KillAnimals](#killanimals)
 * [Home](#home)
