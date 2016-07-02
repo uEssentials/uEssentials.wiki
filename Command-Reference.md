@@ -2,9 +2,9 @@
 
 
 ### Commands:
-* [Home](home)
-* [Jump](jump)
-* [KillAnimals](KillAnimals)
+* [Home](#home)
+* [Jump](#jump)
+* [KillAnimals](#killanimals)
 
 ---
 <a name="home"></a>
