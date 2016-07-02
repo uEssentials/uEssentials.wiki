@@ -1,6 +1,11 @@
 **Argument syntax: ```<optional> [required]```**
 
 
+### Commands:
+* [Home](home)
+* [Jump](jump)
+* [KillAnimals](KillAnimals)
+
 ---
 **Name:** home  
 **Description:** Teleport to your bed.  
