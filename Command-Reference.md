@@ -1,17 +1,67 @@
+**Argument syntax: ```<optional> [required]```**
+
+
 ### Commands:
 * [Home](#home)
 * [Jump](#jump)
-* [KillAnimals](#killanimals)
-
-
-### Info: 
-**Argument syntax: ```<optional> [required]```**
-
-<br>
-<br>
-<br>
-<br>
-<br>
+* [Killanimals](#killanimals)
+* [Spawnvehicle](#spawnvehicle)
+* [Boom](#boom)
+* [Tp](#tp)
+* [Respawnzombies](#respawnzombies)
+* [Respawnanimals](#respawnanimals)
+* [Reply](#reply)
+* [Clearinventory](#clearinventory)
+* [Tpa](#tpa)
+* [Vote](#vote)
+* [Repairvehicle](#repairvehicle)
+* [Refuelvehicle](#refuelvehicle)
+* [Experience](#experience)
+* [Maxskills](#maxskills)
+* [Repair](#repair)
+* [Sudo](#sudo)
+* [Back](#back)
+* [Essentials](#essentials)
+* [Killzombies](#killzombies)
+* [Tell](#tell)
+* [Resetplayer](#resetplayer)
+* [Ping](#ping)
+* [Poll](#poll)
+* [Kill](#kill)
+* [Freeze](#freeze)
+* [Tpall](#tpall)
+* [Kickall](#kickall)
+* [Unfreeze](#unfreeze)
+* [Spawnitem](#spawnitem)
+* [Ascend](#ascend)
+* [Descend](#descend)
+* [Clear](#clear)
+* [Item](#item)
+* [Iteminfo](#iteminfo)
+* [Itemfeatures](#itemfeatures)
+* [Vehiclefeatures](#vehiclefeatures)
+* [Spy](#spy)
+* [Suicide](#suicide)
+* [Position](#position)
+* [Online](#online)
+* [Respawnitems](#respawnitems)
+* [Respawnvehicles](#respawnvehicles)
+* [Shutdown](#shutdown)
+* [Vehicle](#vehicle)
+* [Systemtime](#systemtime)
+* [Tps](#tps)
+* [Skill](#skill)
+* [Pvp](#pvp)
+* [Warp](#warp)
+* [Warps](#warps)
+* [Setwarp](#setwarp)
+* [Delwarp](#delwarp)
+* [Deletekit](#deletekit)
+* [Createkit](#createkit)
+* [Dropkit](#dropkit)
+* [Kits](#kits)
+* [Kit](#kit)
+* [Editkit](#editkit)
 
 ---
 <a name="home"></a>
@@ -32,6 +82,7 @@
  \- `essentials.command.jump`  
 
 ---
+<a name="killanimals"></a>
 **Name:** killanimals  
 **Description:** Kill all animals  
 **Usage:** /killanimals  
@@ -41,6 +92,7 @@
  \- `essentials.command.killanimals`  
 
 ---
+<a name="spawnvehicle"></a>
 **Name:** spawnvehicle  
 **Description:** Spawn a vehicle on player's/given position  
 **Usage:** /spawnvehicle [id] [player] or [x] [y] [z]  
@@ -50,6 +102,7 @@
  \- `essentials.command.spawnvehicle`  
 
 ---
+<a name="boom"></a>
 **Name:** boom  
 **Description:** Create an explosion on player's/given position  
 **Usage:** /boom [player \| \* \| x, y, z]  
@@ -59,6 +112,7 @@
  \- `essentials.command.boom`  
 
 ---
+<a name="tp"></a>
 **Name:** tp  
 **Description:** Teleportation command  
 **Usage:** /tp [player\|place\|x y z] or [player] [player\|place\|x y z]  
@@ -66,6 +120,7 @@
  \- `essentials.command.tp`  
 
 ---
+<a name="respawnzombies"></a>
 **Name:** respawnzombies  
 **Description:** Respawn all zombies  
 **Usage:** /respawnzombies  
@@ -73,6 +128,7 @@
  \- `essentials.command.respawnzombies`  
 
 ---
+<a name="respawnanimals"></a>
 **Name:** respawnanimals  
 **Description:** Respawn all animals  
 **Usage:** /respawnanimals  
@@ -80,6 +136,7 @@
  \- `essentials.command.respawnanimals`  
 
 ---
+<a name="reply"></a>
 **Name:** reply  
 **Description:** Reply to the most recent private message  
 **Usage:** /reply [message]  
@@ -89,6 +146,7 @@
  \- `essentials.command.reply`  
 
 ---
+<a name="clearinventory"></a>
 **Name:** clearinventory  
 **Description:** Clear your/player's inventory  
 **Usage:** /clearinventory \<player\>  
@@ -98,6 +156,7 @@
  \- `essentials.command.clearinventory`  
 
 ---
+<a name="tpa"></a>
 **Name:** tpa  
 **Description:** None  
 **Usage:** /tpa [player\|accept\|deny\|cancel]  
@@ -109,6 +168,7 @@
  \- `essentials.command.tpa.deny`  
 
 ---
+<a name="vote"></a>
 **Name:** vote  
 **Description:** Vote in an pool  
 **Usage:** /vote [yes/no] [poll_name]  
@@ -116,6 +176,7 @@
  \- `essentials.command.vote`  
 
 ---
+<a name="repairvehicle"></a>
 **Name:** repairvehicle  
 **Description:** Repair current/all vehicle  
 **Usage:** /repairvehicle \<all\>  
@@ -126,6 +187,7 @@
  \- `essentials.command.repairvehicle`  
 
 ---
+<a name="refuelvehicle"></a>
 **Name:** refuelvehicle  
 **Description:** Refuel current/all vehicles  
 **Usage:** /refuelvehicle \<all\>  
@@ -135,6 +197,7 @@
  \- `essentials.command.refuelvehicle`  
 
 ---
+<a name="experience"></a>
 **Name:** experience  
 **Description:** Give experience to you/player  
 **Usage:** /experience [amount] \<target\>  
@@ -144,6 +207,7 @@
  \- `essentials.command.experience`  
 
 ---
+<a name="maxskills"></a>
 **Name:** maxskills  
 **Description:** Set to max level all of your/player skills  
 **Usage:** /maxskills \<overpower[true\|false]\> \<player\>  
@@ -151,6 +215,7 @@
  \- `essentials.command.maxskills`  
 
 ---
+<a name="repair"></a>
 **Name:** repair  
 **Description:** Repair all/in hand items  
 **Usage:** /repair [all/hand]  
@@ -160,6 +225,7 @@
  \- `essentials.command.repair`  
 
 ---
+<a name="sudo"></a>
 **Name:** sudo  
 **Description:** Make player or console execute an command  
 **Usage:** /sudo [player/\*console\*/\* = all]  
@@ -167,6 +233,7 @@
  \- `essentials.command.sudo`  
 
 ---
+<a name="back"></a>
 **Name:** back  
 **Description:** Return to position of your death.  
 **Usage:** /back  
@@ -176,6 +243,7 @@
  \- `essentials.command.back`  
 
 ---
+<a name="essentials"></a>
 **Name:** essentials  
 **Description:** Plugin commands  
 **Usage:** /essentials \<commands/help/info/reload/savedata\>  
@@ -187,6 +255,7 @@
  \- `essentials.command.essentials`  
 
 ---
+<a name="killzombies"></a>
 **Name:** killzombies  
 **Description:** Kill all zombies  
 **Usage:** /killzombies  
@@ -196,6 +265,7 @@
  \- `essentials.command.killzombies`  
 
 ---
+<a name="tell"></a>
 **Name:** tell  
 **Description:** Send private message to an player  
 **Usage:** /tell [player] [message]  
@@ -206,6 +276,7 @@
  \- `essentials.command.tell`  
 
 ---
+<a name="resetplayer"></a>
 **Name:** resetplayer  
 **Description:** Reset all player data.  
 **Usage:** /resetplayer [player/playerid]  
@@ -213,6 +284,7 @@
  \- `essentials.command.resetplayer`  
 
 ---
+<a name="ping"></a>
 **Name:** ping  
 **Description:** View your/player ping  
 **Usage:** /ping \<player\>  
@@ -220,6 +292,7 @@
  \- `essentials.command.ping`  
 
 ---
+<a name="poll"></a>
 **Name:** poll  
 **Description:** Start/Stop an poll  
 **Usage:** /poll [start/stop/list/info]  
@@ -227,6 +300,7 @@
  \- `essentials.command.poll`  
 
 ---
+<a name="kill"></a>
 **Name:** kill  
 **Description:** Kill an player  
 **Usage:** /kill [player/\*]  
@@ -234,6 +308,7 @@
  \- `essentials.command.kill`  
 
 ---
+<a name="freeze"></a>
 **Name:** freeze  
 **Description:** Freeze a player/everyone  
 **Usage:** /freeze [player/\*]  
@@ -241,6 +316,7 @@
  \- `essentials.command.freeze`  
 
 ---
+<a name="tpall"></a>
 **Name:** tpall  
 **Description:** Teleport all players to an player/position  
 **Usage:** /tpall [player/position[x, y, z]]  
@@ -248,6 +324,7 @@
  \- `essentials.command.tpall`  
 
 ---
+<a name="kickall"></a>
 **Name:** kickall  
 **Description:** Kick all players  
 **Usage:** /kickall \<reason\>  
@@ -255,6 +332,7 @@
  \- `essentials.command.kickall`  
 
 ---
+<a name="unfreeze"></a>
 **Name:** unfreeze  
 **Description:** Unfreeze a player/everyone  
 **Usage:** /unfreeze [player/\*]  
@@ -262,6 +340,7 @@
  \- `essentials.command.unfreeze`  
 
 ---
+<a name="spawnitem"></a>
 **Name:** spawnitem  
 **Description:** Spawn an item at given position  
 **Usage:** /spawnitem [item] \<amount\> \<x\> \<y\> \<z\>  
@@ -271,6 +350,7 @@
  \- `essentials.command.spawnitem`  
 
 ---
+<a name="ascend"></a>
 **Name:** ascend  
 **Description:** Ascend X "meters".  
 **Usage:** /ascend [amount]  
@@ -280,6 +360,7 @@
  \- `essentials.command.ascend`  
 
 ---
+<a name="descend"></a>
 **Name:** descend  
 **Description:** Descend X "meters".  
 **Usage:** /descend [amount]  
@@ -289,6 +370,7 @@
  \- `essentials.command.descend`  
 
 ---
+<a name="clear"></a>
 **Name:** clear  
 **Description:** Clear things  
 **Usage:** /clear [i = items, v = vehicles, ev = empty vehicles] \<distance\>  
@@ -296,6 +378,7 @@
  \- `essentials.command.clear`  
 
 ---
+<a name="item"></a>
 **Name:** item  
 **Description:** Give an item to you/another player  
 **Usage:** /item [item] \<amount\> or [player\|\* = all] [item] [amount]  
@@ -305,6 +388,7 @@
  \- `essentials.command.item`  
 
 ---
+<a name="iteminfo"></a>
 **Name:** iteminfo  
 **Description:** See information on an item.  
 **Usage:** /iteminfo \<item_id\>  
@@ -314,6 +398,7 @@
  \- `essentials.command.iteminfo`  
 
 ---
+<a name="itemfeatures"></a>
 **Name:** itemfeatures  
 **Description:** Item features  
 **Usage:** /itemfeatures [autoreload \| autorepair] [on\|off]  
@@ -323,6 +408,7 @@
  \- `essentials.command.itemfeatures`  
 
 ---
+<a name="vehiclefeatures"></a>
 **Name:** vehiclefeatures  
 **Description:** Vehicle features  
 **Usage:** /vehiclefeatures [autorefuel \| autorepair] [on\|off]  
@@ -333,6 +419,7 @@
  \- `essentials.command.vehiclefeatures`  
 
 ---
+<a name="spy"></a>
 **Name:** spy  
 **Description:** Toggle spy mode  
 **Usage:** /spy  
@@ -340,6 +427,7 @@
  \- `essentials.command.spy`  
 
 ---
+<a name="suicide"></a>
 **Name:** suicide  
 **Description:** Kill yourself  
 **Usage:** /suicide  
@@ -347,6 +435,7 @@
  \- `essentials.command.suicide`  
 
 ---
+<a name="position"></a>
 **Name:** position  
 **Description:** View your/another player position.  
 **Usage:** /position \<player\>  
@@ -357,6 +446,7 @@
  \- `essentials.command.position`  
 
 ---
+<a name="online"></a>
 **Name:** online  
 **Description:** View the number of online players  
 **Usage:** /online  
@@ -364,6 +454,7 @@
  \- `essentials.command.online`  
 
 ---
+<a name="respawnitems"></a>
 **Name:** respawnitems  
 **Description:** Respawn all items.  
 **Usage:** /respawnitems  
@@ -371,6 +462,7 @@
  \- `essentials.command.respawnitems`  
 
 ---
+<a name="respawnvehicles"></a>
 **Name:** respawnvehicles  
 **Description:** Respawn all vehicles.  
 **Usage:** /respawnvehicles  
@@ -378,6 +470,7 @@
  \- `essentials.command.respawnvehicles`  
 
 ---
+<a name="shutdown"></a>
 **Name:** shutdown  
 **Description:** Shutdown server  
 **Usage:** /shutdown \<reason\>  
@@ -387,6 +480,7 @@
  \- `essentials.command.shutdown`  
 
 ---
+<a name="vehicle"></a>
 **Name:** vehicle  
 **Description:** None  
 **Usage:** /vehicle [vehicle] or [player\|\* = all] [vehicle]  
@@ -396,6 +490,7 @@
  \- `essentials.command.vehicle`  
 
 ---
+<a name="systemtime"></a>
 **Name:** systemtime  
 **Description:** Show system time.  
 **Usage:** /systemtime  
@@ -405,6 +500,7 @@
  \- `essentials.command.systemtime`  
 
 ---
+<a name="tps"></a>
 **Name:** tps  
 **Description:** Show tps.  
 **Usage:** /tps  
@@ -412,6 +508,7 @@
  \- `essentials.command.tps`  
 
 ---
+<a name="skill"></a>
 **Name:** skill  
 **Description:** Edit skill of an player|you  
 **Usage:** /skill [skill] [value\|max] or [player\|\*] [skill] [value\|max]  
@@ -419,6 +516,7 @@
  \- `essentials.command.skill`  
 
 ---
+<a name="pvp"></a>
 **Name:** pvp  
 **Description:** Enable or disable pvp  
 **Usage:** /pvp [on\|off]  
@@ -426,6 +524,7 @@
  \- `essentials.command.pvp`  
 
 ---
+<a name="warp"></a>
 **Name:** warp  
 **Description:** Teleport you to given warp.  
 **Usage:** /warp [warp_name]  
@@ -433,6 +532,7 @@
  \- `essentials.command.warp`  
 
 ---
+<a name="warps"></a>
 **Name:** warps  
 **Description:** View available warps  
 **Usage:** /warps  
@@ -440,6 +540,7 @@
  \- `essentials.command.warps`  
 
 ---
+<a name="setwarp"></a>
 **Name:** setwarp  
 **Description:** Set an warp.  
 **Usage:** /setwarp [warp_name] \<x\> \<y\> \<z\>  
@@ -447,6 +548,7 @@
  \- `essentials.command.setwarp`  
 
 ---
+<a name="delwarp"></a>
 **Name:** delwarp  
 **Description:** Delete an existing warp  
 **Usage:** /delwarp [warp_name]  
@@ -456,6 +558,7 @@
  \- `essentials.command.delwarp`  
 
 ---
+<a name="deletekit"></a>
 **Name:** deletekit  
 **Description:** Delete an kit.  
 **Usage:** /deletekit [name]  
@@ -465,6 +568,7 @@
  \- `essentials.command.deletekit`  
 
 ---
+<a name="createkit"></a>
 **Name:** createkit  
 **Description:** Create a kit.  
 **Usage:** /createkit [name] \<cooldown\> \<resetCooldownWhenDie\> \<cost\>  
@@ -474,6 +578,7 @@
  \- `essentials.command.createkit`  
 
 ---
+<a name="dropkit"></a>
 **Name:** dropkit  
 **Description:** Drop an kit at given player/position  
 **Usage:** /dropkit [kit] \<player \| x y z\>  
@@ -483,6 +588,7 @@
  \- `essentials.command.dropkit`  
 
 ---
+<a name="kits"></a>
 **Name:** kits  
 **Description:** View available kits  
 **Usage:** /kits  
@@ -490,6 +596,7 @@
  \- `essentials.command.kits`  
 
 ---
+<a name="kit"></a>
 **Name:** kit  
 **Description:** Get an kit  
 **Usage:** /kit [kit_name] \<player \| \*\>  
@@ -498,6 +605,7 @@
  \- `essentials.kit.name`  **Allow use of an specific kit. (e.g essentials.kit.sniper)**  
 
 ---
+<a name="editkit"></a>
 **Name:** editkit  
 **Description:** Edit an kit  
 **Usage:** /editkit [kit] [see \| additem \| delitem \| set]  
@@ -505,3 +613,5 @@
  \- `ekit`  
 **Permissions:**  
  \- `essentials.command.editkit`  
+
+---
