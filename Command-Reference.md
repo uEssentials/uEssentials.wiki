@@ -7,6 +7,7 @@
 * [KillAnimals](KillAnimals)
 
 ---
+<a name="home"></a>
 **Name:** home  
 **Description:** Teleport to your bed.  
 **Usage:** /home  
@@ -16,6 +17,7 @@
  \- `essentials.command.home`  
 
 ---
+<a name="jump"></a>
 **Name:** jump  
 **Description:** Teleport to a position that you are looking towards.  
 **Usage:** /jump \<max_distance\>  
