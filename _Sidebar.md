@@ -1,3 +1,5 @@
+### Wiki
+
 * [Permissions](Permissions-Reference)
 * [Configuration](Configuration)
 * [Kits](Kits-Reference)
