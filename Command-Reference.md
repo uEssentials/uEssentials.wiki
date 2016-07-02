@@ -1,5 +1,6 @@
 > **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find an specific command.
 
+
 **Argument syntax: ```<optional> [required]```**
 
 
