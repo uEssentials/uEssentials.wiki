@@ -4,7 +4,6 @@ _Please note that this page is under construction; this list is not yet complete
 
 | Overall					|  
 | :------					| -------
-  essentials.command.*			| Allow use of all commands.
   essentials.command.[\<command\>](https://github.com/uEssentials/uEssentials/wiki/Command-Reference)	| Allow use of a specific command.
   essentials.textcommand.\<command\>			| Allow use of a specific text command.
 
@@ -43,7 +42,6 @@ _Please note that this page is under construction; this list is not yet complete
 
 | Custom Access					|  
 | :------					| -------
-  essentials.kit.*				| Allow use of all kits.
   essentials.kit.\<kit_name\>			| Allow use of a specific kit.
   essentials.kit.\<kit_name\>.other		| Allow giving a specific kit to another player.
   essentials.warp.\<warp_name\>			| Allow use of a specific warp.
@@ -61,7 +59,6 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.bypass.commandcost                 | Bypass command cost.
   essentials.bypass.blacklist.vehicle           | Bypass vehicle blacklist. 
   essentials.bypass.blacklist.item              | Bypass item blacklist. 
-  essentials.keepskill.*			| Prevents player from losing any skills.
   essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt)	| Prevents player from losing a specific skill.
   essentials.keepskill.\<percentage\>	| Keep \<percentage\> of all skills, when player die.
   essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt).\<%\>	| Keep \<percentage\> of a specific skill, when player die.
