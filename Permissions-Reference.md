@@ -60,5 +60,5 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.bypass.blacklist.vehicle           | Bypass vehicle blacklist. 
   essentials.bypass.blacklist.item              | Bypass item blacklist. 
   essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt)	| Prevents player from losing a specific skill.
-  essentials.keepskill.\<percentage\>	| Keep \<percentage\> of all skills, when player die.
+  essentials.keepskill.\<%\>	| Keep \<percentage\> of all skills, when player die.
   essentials.keepskill.[\<skill\>](https://gist.githubusercontent.com/leonardosnt/195c0b196707c0977fdd/raw/780a1bce02b660ed2b51e24fb03959e1cfdbe54c/gistfile1.txt).\<%\>	| Keep \<percentage\> of a specific skill, when player die.
