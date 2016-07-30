@@ -17,14 +17,9 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.tpa.send		| Allow use of `/tpa send`.
   essentials.command.tpa.cancel		| Allow use of `/tpa cancel`.
   essentials.command.tpa.deny		| Allow use of `/tpa deny`.
-
- 
- 
-## Special Cases
-
-| Plugin Admin					|  
-| :------					| -------
-  essentials.reload				| Allow use of `/essentials reload` to reload the Essentials plugin.
+  essentials.command.essentials.reload  | Allow use of `/essentials reload` to reload the uEssentials plugin.
+  essentials.command.essentials.savedata | Allow use of `/essentials savedata`.
+  essentials.command.essentials.debug | Allow use of `/essentials debug`.
 
 | Affecting the World				|  
 | :------					| -------
@@ -47,6 +42,10 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.warp.\<warp_name\>			| Allow use of a specific warp.
   essentials.command.itemfeatures.autorepair    | Allow use of `/itemfeatures autorepair`
   essentials.command.itemfeatures.autoreload    | Allow use of `/itemfeatures autoreload`
+  essentials.command.itemfeatures.all           | Allow use of `/itemfeatures all`
+  essentials.command.vehiclefeatures.autorepair | Allow use of `/vehiclefeatures autorepair`
+  essentials.command.vehiclefeatures.autorefuel | Allow use of `/vehiclefeatures autorefuel`
+  essentials.command.vehiclefeatures.all        | Allow use of `/vehiclefeatures all`
 
 | Passive Abilities				|  
 | :------					| -------
