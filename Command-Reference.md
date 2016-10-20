@@ -1,4 +1,4 @@
-> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find an specific command.
+> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find an specific command, or use Quick Links below.
 
 
 **Argument syntax: ```<optional> [required]```**
