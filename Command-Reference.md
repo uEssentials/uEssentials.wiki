@@ -3,7 +3,7 @@
 
 **Argument syntax: ```<optional> [required]```**
 
-test
+
 ## Quick links:  
  * [Ascend](#ascend)  
  * [Back](#back)  
