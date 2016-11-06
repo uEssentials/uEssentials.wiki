@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 06/11/2016 00:02:57).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 06/11/2016 00:16:06).**
 
 
 ***
@@ -15,7 +15,6 @@
  * [Boom](#boom)  
  * [Clear](#clear)  
  * [Clearinventory](#clearinventory)  
- * [Cls](#cls)  
  * [Createkit](#createkit)  
  * [Deletekit](#deletekit)  
  * [Delwarp](#delwarp)  
@@ -58,7 +57,6 @@
  * [Spawnitem](#spawnitem)  
  * [Spawnvehicle](#spawnvehicle)  
  * [Spypm](#spypm)  
- * [Stoptasks](#stoptasks)  
  * [Sudo](#sudo)  
  * [Suicide](#suicide)  
  * [Systemtime](#systemtime)  
@@ -125,13 +123,6 @@
  \- `essentials.command.clearinventory`  
 
 ---
-<a name="cls"></a>
-**Name:** cls  
-**Usage:** `/cls`  
-**Permissions:**  
- \- `essentials.command.cls`  
-
----
 <a name="createkit"></a>
 **Name:** createkit  
 **Description:** `Create a kit.`  
@@ -144,7 +135,7 @@
 ---
 <a name="deletekit"></a>
 **Name:** deletekit  
-**Description:** `Delete an kit.`  
+**Description:** `Delete a kit.`  
 **Usage:** `/deletekit [name]`  
 **Aliases:**  
  \- `dkit`  
@@ -174,7 +165,7 @@
 ---
 <a name="dropkit"></a>
 **Name:** dropkit  
-**Description:** `Drop an kit at given player/position`  
+**Description:** `Drop a kit at given player/position`  
 **Usage:** `/dropkit [kit] <player | x y z>`  
 **Aliases:**  
  \- `dk`  
@@ -184,7 +175,7 @@
 ---
 <a name="editkit"></a>
 **Name:** editkit  
-**Description:** `Edit an kit`  
+**Description:** `Edit a kit`  
 **Usage:** `/editkit [kit] [view | additem | delitem | set]`  
 **Aliases:**  
  \- `ekit`  
@@ -207,7 +198,7 @@
 <a name="experience"></a>
 **Name:** experience  
 **Description:** `Give experience to you/player`  
-**Usage:** `/experience [amount] <target>`  
+**Usage:** `/experience [amount] <target/*>`  
 **Aliases:**  
  \- `exp`  
 **Permissions:**  
@@ -280,7 +271,7 @@
 ---
 <a name="kill"></a>
 **Name:** kill  
-**Description:** `Kill an player`  
+**Description:** `Kill a player`  
 **Usage:** `/kill [player/*]`  
 **Permissions:**  
  \- `essentials.command.kill`  
@@ -308,7 +299,7 @@
 ---
 <a name="kit"></a>
 **Name:** kit  
-**Description:** `Get an kit`  
+**Description:** `Get a kit`  
 **Usage:** `/kit [kit_name] <player | *>`  
 **Permissions:**  
  \- `essentials.command.kit`  
@@ -348,7 +339,7 @@
 ---
 <a name="poll"></a>
 **Name:** poll  
-**Description:** `Start/Stop an poll`  
+**Description:** `Start/Stop a poll`  
 **Usage:** `/poll [start | stop | list | info]`  
 **Permissions:**  
  \- `essentials.command.poll`  
@@ -466,7 +457,7 @@
 ---
 <a name="setwarp"></a>
 **Name:** setwarp  
-**Description:** `Set an warp.`  
+**Description:** `Set a warp.`  
 **Usage:** `/setwarp [warp_name] <x> <y> <z>`  
 **Permissions:**  
  \- `essentials.command.setwarp`  
@@ -484,7 +475,7 @@
 ---
 <a name="skill"></a>
 **Name:** skill  
-**Description:** `Edit skill of an player|you`  
+**Description:** `Edit skill of a player|you`  
 **Usage:** `/skill [skill] [value|max] or [player|*] [skill] [value|max]`  
 **Permissions:**  
  \- `essentials.command.skill`  
@@ -518,16 +509,9 @@
  \- `essentials.command.spypm`  
 
 ---
-<a name="stoptasks"></a>
-**Name:** stoptasks  
-**Usage:** `/stoptasks`  
-**Permissions:**  
- \- `essentials.command.stoptasks`  
-
----
 <a name="sudo"></a>
 **Name:** sudo  
-**Description:** `Make player or console execute an command`  
+**Description:** `Make player or console execute a command`  
 **Usage:** `/sudo [player/*/*console*/]`  
 **Permissions:**  
  \- `essentials.command.sudo`  
@@ -553,7 +537,7 @@
 ---
 <a name="tell"></a>
 **Name:** tell  
-**Description:** `Send private message to an player`  
+**Description:** `Send private message to a player`  
 **Usage:** `/tell [player] [message]`  
 **Aliases:**  
  \- `msg`  
@@ -564,7 +548,7 @@
 ---
 <a name="tellraw"></a>
 **Name:** tellraw  
-**Description:** `Send raw message to an player.`  
+**Description:** `Send raw message to a player.`  
 **Usage:** `/tellraw [player/*console*] [message]`  
 **Permissions:**  
  \- `essentials.command.tellraw`  
@@ -572,7 +556,7 @@
 ---
 <a name="tp"></a>
 **Name:** tp  
-**Description:** `Teleport to an player or place.`  
+**Description:** `Teleport to a player or place.`  
 **Usage:** `/tp [player|place|x y z] or [player] [player|place|x y z]`  
 **Permissions:**  
  \- `essentials.command.tp`  
@@ -591,7 +575,7 @@
 ---
 <a name="tpall"></a>
 **Name:** tpall  
-**Description:** `Teleport all players to an player/position`  
+**Description:** `Teleport all players to a player/position`  
 **Usage:** `/tpall [player/x y z]`  
 **Permissions:**  
  \- `essentials.command.tpall`  
@@ -635,7 +619,7 @@
 ---
 <a name="vote"></a>
 **Name:** vote  
-**Description:** `Vote in an pool`  
+**Description:** `Vote in a pool`  
 **Usage:** `/vote [yes/no] [poll_name]`  
 **Permissions:**  
  \- `essentials.command.vote`  
