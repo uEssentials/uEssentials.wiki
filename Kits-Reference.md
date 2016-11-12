@@ -54,6 +54,7 @@ Consider using this site to check if your configuration is valid. http://www.jso
         "Amount": 1
       }
     ],
+    "Cost": 0.0,                 // Cost per use.
     "Cooldown": 120,             // Cooldown (in seconds)
     "ResetCooldownWhenDie": true // Determine if the current cooldown will be 
   }                              // 'removed' when player die
