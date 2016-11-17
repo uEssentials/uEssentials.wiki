@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 06/11/2016 00:16:06).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 17/11/2016 20:20:40).**
 
 
 ***
@@ -619,7 +619,7 @@
 ---
 <a name="vote"></a>
 **Name:** vote  
-**Description:** `Vote in a pool`  
+**Description:** `Vote in a poll`  
 **Usage:** `/vote [yes/no] [poll_name]`  
 **Permissions:**  
  \- `essentials.command.vote`  
