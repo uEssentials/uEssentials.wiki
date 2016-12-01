@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 30/11/2016 22:13:48).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 30/11/2016 22:14:43).**
 
 
 ***
@@ -125,7 +125,7 @@
 ---
 <a name="createkit"></a>
 **Name:** createkit  
-**Description:** `Create a kit.`  
+**Description:** `Create a kit using your inventory items.`  
 **Usage:** `/createkit [name] <cooldown> <resetCooldownWhenDie> <cost>`  
 **Aliases:**  
  \- `ckit`  
