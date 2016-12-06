@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 > **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 05/12/2016 22:58:34).**
 
 
@@ -653,3 +654,7 @@
 
 ---
  
+=======
+| Command | Aliases | Permission | Description
+| ------------- |:-------------:| -----:|:-------------:|
+>>>>>>> c25a48941aea17262965b369243cc2ccaa03e4c6
