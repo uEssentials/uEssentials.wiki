@@ -1,9 +1,9 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 05/12/2016 22:48:55).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 05/12/2016 22:50:20).**
 
 
 ***
 
-> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find an specific command, or use Quick Links below.
+> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find a specific command, or use Quick Links below.
 
 
 **Argument syntax: ```<optional> [required]```**
