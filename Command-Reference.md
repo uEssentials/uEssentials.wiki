@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 18:05:58).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 18:48:32).**
 
 
 ***
@@ -9,7 +9,7 @@
 **Argument syntax: ```<optional> [required]```**
 
 
-## Quick links:  
+## Quick links:
  * [Ascend](#ascend)  
  * [Back](#back)  
  * [Boom](#boom)  
@@ -652,4 +652,3 @@
  \- `essentials.command.warps`  
 
 ---
- 
