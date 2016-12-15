@@ -49,7 +49,6 @@ _Please note that this page is under construction; this list is not yet complete
 
 | Passive Abilities				|  
 | :------					| -------
-  essentials.bypass.*				| Bypass everything.
   essentials.bypass.antispam			| Bypass the anti-spam feature; chat as fast as you want.
   essentials.bypass.homecooldown		| Bypass the `/home` cooldown; no waiting for the teleport.
   essentials.bypass.itemlimit			| Bypass `/item` amount limits; spawn as much as you want.
