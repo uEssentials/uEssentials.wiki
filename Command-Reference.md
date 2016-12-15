@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 18:48:32).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 19:02:13).**
 
 
 ***
@@ -122,6 +122,8 @@
  \- `ci`  
 **Permissions:**  
  \- `essentials.command.clearinventory`  
+ \- `essentials.command.clearinventory.all | Allow to clear inventory of everyone.`  
+ \- `essentials.command.clearinventory.other | Allow to clear inventory of another player`  
 
 ---
 <a name="createkit"></a>
