@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 05/12/2016 22:58:59).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 18:05:58).**
 
 
 ***
@@ -117,7 +117,7 @@
 <a name="clearinventory"></a>
 **Name:** clearinventory  
 **Description:** `Clear your/player's inventory`  
-**Usage:** `/clearinventory <player>`  
+**Usage:** `/clearinventory <player | *>`  
 **Aliases:**  
  \- `ci`  
 **Permissions:**  
@@ -317,7 +317,7 @@
 <a name="maxskills"></a>
 **Name:** maxskills  
 **Description:** `Set to max level all of your/player skills`  
-**Usage:** `/maxskills <overpower[true|false]> <player>`  
+**Usage:** `/maxskills <overpower[true|false]> <player | *>`  
 **Permissions:**  
  \- `essentials.command.maxskills`  
 
