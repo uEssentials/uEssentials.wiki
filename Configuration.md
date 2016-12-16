@@ -1,23 +1,28 @@
 **You can reload config using `/ess reload config`.**       
+
+**You can reload config using `/ess reload config`.**       
 **Some things need to restart the server.**
 
 ```java
 {
-  "Locale": "en", // Supported locales (en, pt-br, es, ru)
-  "PrivateMessageFormat": "(From {0}): {1}",
-  "PrivateMessageFormat2": "(To {0}): {1}",
+  "Locale": "en",
+  "PrivateMessage": {
+    "FormatFrom": "(From {0}): {1}",
+    "FormatTo": "(To {0}): {1}",
+    "FormatSpy": "<gray>Spy: {0} -> {1}: {2}",
+    "ConsoleDisplayName": "*console*"
+  },
   "UnfreezeOnDeath": true,
-  "UnfreezeOnQuit": false,
-  "EnableUnknownMessage": true,
+  "UnfreezeOnQuit": true,
   "EnableTextCommands": true,
   "EnableDeathMessages": true,
   "EnableJoinLeaveMessage": true,
-  "AdminBypassWarpCooldown": true,
-  "PerWarpPermission": true,
-  "WarpCooldown": 5,
+  "ShowPermissionOnErrorMessage": true,
+  "SaveCommandCooldowns": false,
   "EnablePollRunningMessage": true,
   "PollRunningMessageCooldown": 20,
   "ServerFrameRate": -1,
+  "BackDelay": 10,
   "ItemSpawnLimit": 10,
   "AntiSpam": {
     "Enabled": true,
@@ -28,18 +33,18 @@
     "DownloadLatest": true,
     "AlertOnJoin": true
   },
-  "HomeCommand": {
-    "Cooldown": 30,
-    "Delay": 5,
-    "CancelWhenMove": true
+  "Home": {
+    "TeleportDelay": 5,
+    "CancelTeleportWhenMove": true
   },
-  "WebKits": {
-    "Url": "",
-    "Enabled": false
+  "Warp": {
+    "TeleportDelay": 5,
+    "CancelTeleportWhenMove": false,
+    "PerWarpPermission": true
   },
-  "WebConfig": {
-    "Url": "",
-    "Enabled": false
+  "VehicleFeatures": {
+    "RefuelPercentage": 20,
+    "RepairPercentage": 70
   },
   "Kit": {
     "ShowCost": true,
@@ -49,6 +54,7 @@
     "ResetGlobalCooldownWhenDie": false
   },
   "Tpa": {
+    "CancelTeleportWhenMove": true,
     "ExpireDelay": 10,
     "TeleportDelay": 5
   },
@@ -58,16 +64,15 @@
     "UconomyCurrency": "$"
   },
   "AutoAnnouncer": {
-    "MessageInterval": 30,
+    "Interval": 30,
     "RandomMessages": false,
     "Enabled": false,
     "Messages": [
-      "<cyan>You can see kits by typing /kits, and to get a kit by typing /kit <name>",
-      "<red>Messaage 1",
-      "<green>Message 2",
-      "<blue>Message 3",
-      "<yellow>Message 4",
-      "<purple>Message 5"
+      "<red>Automatic message 1",
+      "<green>Automatic message 2",
+      "<blue>Automatic message 3",
+      "<yellow>Automatic message 4",
+      "<magenta>Automatic message 5"
     ]
   },
   "AutoCommands": {
