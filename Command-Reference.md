@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 15/12/2016 19:02:13).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 16/12/2016 16:43:00).**
 
 
 ***
@@ -41,6 +41,7 @@
  * [Poll](#poll)  
  * [Position](#position)  
  * [Pvp](#pvp)  
+ * [Refuelgenerator](#refuelgenerator)  
  * [Refuelvehicle](#refuelvehicle)  
  * [Repair](#repair)  
  * [Repairvehicle](#repairvehicle)  
@@ -364,6 +365,16 @@
 **Usage:** `/pvp [on|off]`  
 **Permissions:**  
  \- `essentials.command.pvp`  
+
+---
+<a name="refuelgenerator"></a>
+**Name:** refuelgenerator  
+**Description:** `Refuel generators in specific radius (default 20).`  
+**Usage:** `/refuelgenerator <radius> <percentage>`  
+**Aliases:**  
+ \- `refuelgen`  
+**Permissions:**  
+ \- `essentials.command.refuelgenerator`  
 
 ---
 <a name="refuelvehicle"></a>
