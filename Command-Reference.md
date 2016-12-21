@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 21/12/2016 18:58:47).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 21/12/2016 19:02:01).**
 
 
 ***
@@ -599,7 +599,6 @@
 ---
 <a name="vehicle"></a>
 **Name:** vehicle<br>
-**Description:** ``<br>
 **Usage:** `/vehicle [vehicle] or [player|* = all] [vehicle]`<br>
 **Aliases:**<br>
 \- `v`<br>

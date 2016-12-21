@@ -594,7 +594,6 @@
 ---
 <a name="vehicle"></a>
 **Nome:** vehicle<br>
-**Descrição:** ``<br>
 **Uso correto:** `/vehicle [vehicle] or [player|* = all] [vehicle]`<br>
 **Atalhos:**<br>
 \- `v`<br>
