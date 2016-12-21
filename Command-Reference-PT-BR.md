@@ -117,8 +117,8 @@
 \- `ci`<br>
 **Permissões:**<br>
 \- `essentials.command.clearinventory`<br>
-\- `essentials.command.clearinventory.all` **()** <br>
-\- `essentials.command.clearinventory.other` **()** <br>
+\- `essentials.command.clearinventory.all` **(Permite limpar o inventário de todos os jogadores (/ci *))** <br>
+\- `essentials.command.clearinventory.other` **(Permite limpar o inventário de um jogador específico (/ci player))** <br>
 
 ---
 <a name="createkit"></a>
