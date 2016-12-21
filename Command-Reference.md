@@ -1,9 +1,9 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 16/12/2016 16:43:00).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 21/12/2016 18:39:49).**
 
 
 ***
 
-> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find a specific command, or use Quick Links below.
+> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find a specific command.
 
 
 **Argument syntax: ```<optional> [required]```**
@@ -75,582 +75,569 @@
  * [Warps](#warps)  
 
 
+---
 
 <a name="ascend"></a>
-**Name:** ascend  
-**Description:** `Ascend X "meters".`  
-**Usage:** `/ascend [amount]`  
-**Aliases:**  
- \- `asc`  
-**Permissions:**  
- \- `essentials.command.ascend`  
+**Name:** ascend<br>
+**Description:** `Ascend X "meters".`<br>
+**Usage:** `/ascend [amount]`<br>
+**Aliases:**<br>
+\- `asc`<br>
+**Permissions:**<br>
+\- `essentials.command.ascend`<br>
 
 ---
 <a name="back"></a>
-**Name:** back  
-**Description:** `Return to position of your death.`  
-**Usage:** `/back`  
-**Aliases:**  
- \- `ret`  
-**Permissions:**  
- \- `essentials.command.back`  
+**Name:** back<br>
+**Description:** `Return to position of your death.`<br>
+**Aliases:**<br>
+\- `ret`<br>
+**Permissions:**<br>
+\- `essentials.command.back`<br>
 
 ---
 <a name="boom"></a>
-**Name:** boom  
-**Description:** `Create an explosion on player's/given position`  
-**Usage:** `/boom [player | * | x, y, z]`  
-**Aliases:**  
- \- `explode`  
-**Permissions:**  
- \- `essentials.command.boom`  
+**Name:** boom<br>
+**Description:** `Create an explosion on player's/given position`<br>
+**Usage:** `/boom [player | * | x, y, z]`<br>
+**Aliases:**<br>
+\- `explode`<br>
+**Permissions:**<br>
+\- `essentials.command.boom`<br>
 
 ---
 <a name="clear"></a>
-**Name:** clear  
-**Description:** `Clear things`  
-**Usage:** `/clear [i = items, v = vehicles, ev = empty vehicles] <distance>`  
-**Permissions:**  
- \- `essentials.command.clear`  
+**Name:** clear<br>
+**Description:** `Clear things`<br>
+**Usage:** `/clear [i = items, v = vehicles, ev = empty vehicles] <distance>`<br>
+**Permissions:**<br>
+\- `essentials.command.clear`<br>
 
 ---
 <a name="clearinventory"></a>
-**Name:** clearinventory  
-**Description:** `Clear your/player's inventory`  
-**Usage:** `/clearinventory <player | *>`  
-**Aliases:**  
- \- `ci`  
-**Permissions:**  
- \- `essentials.command.clearinventory`  
- \- `essentials.command.clearinventory.all | Allow to clear inventory of everyone.`  
- \- `essentials.command.clearinventory.other | Allow to clear inventory of another player`  
+**Name:** clearinventory<br>
+**Description:** `Clear your/player's inventory`<br>
+**Usage:** `/clearinventory <player | *>`<br>
+**Aliases:**<br>
+\- `ci`<br>
+**Permissions:**<br>
+\- `essentials.command.clearinventory`<br>
+\- `essentials.command.clearinventory.all` **(Allow to clear inventory of everyone)** <br>
+\- `essentials.command.clearinventory.other` **(Allow to clear inventory of another player)** <br>
 
 ---
 <a name="createkit"></a>
-**Name:** createkit  
-**Description:** `Create a kit using your inventory items.`  
-**Usage:** `/createkit [name] <cooldown> <resetCooldownWhenDie> <cost>`  
-**Aliases:**  
- \- `ckit`  
-**Permissions:**  
- \- `essentials.command.createkit`  
+**Name:** createkit<br>
+**Description:** `Create a kit using your inventory items.`<br>
+**Usage:** `/createkit [name] <cooldown> <resetCooldownWhenDie> <cost>`<br>
+**Aliases:**<br>
+\- `ckit`<br>
+**Permissions:**<br>
+\- `essentials.command.createkit`<br>
 
 ---
 <a name="deletekit"></a>
-**Name:** deletekit  
-**Description:** `Delete a kit.`  
-**Usage:** `/deletekit [name]`  
-**Aliases:**  
- \- `dkit`  
-**Permissions:**  
- \- `essentials.command.deletekit`  
+**Name:** deletekit<br>
+**Description:** `Delete a kit.`<br>
+**Usage:** `/deletekit [name]`<br>
+**Aliases:**<br>
+\- `dkit`<br>
+**Permissions:**<br>
+\- `essentials.command.deletekit`<br>
 
 ---
 <a name="delwarp"></a>
-**Name:** delwarp  
-**Description:** `Delete an existing warp`  
-**Usage:** `/delwarp [warp_name]`  
-**Aliases:**  
- \- `deletewarp`  
-**Permissions:**  
- \- `essentials.command.delwarp`  
+**Name:** delwarp<br>
+**Description:** `Delete an existing warp`<br>
+**Usage:** `/delwarp [warp_name]`<br>
+**Aliases:**<br>
+\- `deletewarp`<br>
+**Permissions:**<br>
+\- `essentials.command.delwarp`<br>
 
 ---
 <a name="descend"></a>
-**Name:** descend  
-**Description:** `Descend X "meters".`  
-**Usage:** `/descend [amount]`  
-**Aliases:**  
- \- `desc`  
-**Permissions:**  
- \- `essentials.command.descend`  
+**Name:** descend<br>
+**Description:** `Descend X "meters".`<br>
+**Usage:** `/descend [amount]`<br>
+**Aliases:**<br>
+\- `desc`<br>
+**Permissions:**<br>
+\- `essentials.command.descend`<br>
 
 ---
 <a name="dropkit"></a>
-**Name:** dropkit  
-**Description:** `Drop a kit at given player/position`  
-**Usage:** `/dropkit [kit] <player | x y z>`  
-**Aliases:**  
- \- `dk`  
-**Permissions:**  
- \- `essentials.command.dropkit`  
+**Name:** dropkit<br>
+**Description:** `Drop a kit at given player/position`<br>
+**Usage:** `/dropkit [kit] <player | x y z>`<br>
+**Aliases:**<br>
+\- `dk`<br>
+**Permissions:**<br>
+\- `essentials.command.dropkit`<br>
 
 ---
 <a name="editkit"></a>
-**Name:** editkit  
-**Description:** `Edit a kit`  
-**Usage:** `/editkit [kit] [view | additem | delitem | set]`  
-**Aliases:**  
- \- `ekit`  
-**Permissions:**  
- \- `essentials.command.editkit`  
+**Name:** editkit<br>
+**Description:** `Edit a kit`<br>
+**Usage:** `/editkit [kit] [view | additem | delitem | set]`<br>
+**Aliases:**<br>
+\- `ekit`<br>
+**Permissions:**<br>
+\- `essentials.command.editkit`<br>
 
 ---
 <a name="essentials"></a>
-**Name:** essentials  
-**Description:** `Plugin commands`  
-**Usage:** `/essentials <commands/help/info/reload/savedata>`  
-**Aliases:**  
- \- `ess`  
- \- `?`  
- \- `uessentials`  
-**Permissions:**  
- \- `essentials.command.essentials`  
+**Name:** essentials<br>
+**Description:** `Plugin commands`<br>
+**Usage:** `/essentials <commands/help/info/reload/savedata>`<br>
+**Aliases:**<br>
+\- `ess`<br>
+\- `?`<br>
+\- `uessentials`<br>
+**Permissions:**<br>
+\- `essentials.command.essentials`<br>
 
 ---
 <a name="experience"></a>
-**Name:** experience  
-**Description:** `Give experience to you/player`  
-**Usage:** `/experience [amount] <target/*>`  
-**Aliases:**  
- \- `exp`  
-**Permissions:**  
- \- `essentials.command.experience`  
+**Name:** experience<br>
+**Description:** `Give experience to you/player`<br>
+**Usage:** `/experience [amount] <target/*>`<br>
+**Aliases:**<br>
+\- `exp`<br>
+**Permissions:**<br>
+\- `essentials.command.experience`<br>
 
 ---
 <a name="freeze"></a>
-**Name:** freeze  
-**Description:** `Freeze a player/everyone`  
-**Usage:** `/freeze [player/*]`  
-**Permissions:**  
- \- `essentials.command.freeze`  
+**Name:** freeze<br>
+**Description:** `Freeze a player/everyone`<br>
+**Usage:** `/freeze [player/*]`<br>
+**Permissions:**<br>
+\- `essentials.command.freeze`<br>
 
 ---
 <a name="home"></a>
-**Name:** home  
-**Description:** `Teleport to your bed.`  
-**Usage:** `/home`  
-**Aliases:**  
- \- `h`  
-**Permissions:**  
- \- `essentials.command.home`  
+**Name:** home<br>
+**Description:** `Teleport to your bed.`<br>
+**Aliases:**<br>
+\- `h`<br>
+**Permissions:**<br>
+\- `essentials.command.home`<br>
 
 ---
 <a name="item"></a>
-**Name:** item  
-**Description:** `Give an item to you/another player`  
-**Usage:** `/item [item] <amount> or [player|* = all] [item] [amount]`  
-**Aliases:**  
- \- `i`  
-**Permissions:**  
- \- `essentials.command.item`  
+**Name:** item<br>
+**Description:** `Give an item to you/another player`<br>
+**Usage:** `/item [item] <amount> or [player|* = all] [item] [amount]`<br>
+**Aliases:**<br>
+\- `i`<br>
+**Permissions:**<br>
+\- `essentials.command.item`<br>
 
 ---
 <a name="itemfeatures"></a>
-**Name:** itemfeatures  
-**Description:** `Item features`  
-**Usage:** `/itemfeatures [autoreload | autorepair | all] [on | off]`  
-**Aliases:**  
- \- `if`  
-**Permissions:**  
- \- `essentials.command.itemfeatures`  
+**Name:** itemfeatures<br>
+**Description:** `Item features`<br>
+**Usage:** `/itemfeatures [autoreload | autorepair | all] [on | off]`<br>
+**Aliases:**<br>
+\- `if`<br>
+**Permissions:**<br>
+\- `essentials.command.itemfeatures`<br>
 
 ---
 <a name="iteminfo"></a>
-**Name:** iteminfo  
-**Description:** `See information on an item.`  
-**Usage:** `/iteminfo <item id>`  
-**Aliases:**  
- \- `ii`  
-**Permissions:**  
- \- `essentials.command.iteminfo`  
+**Name:** iteminfo<br>
+**Description:** `See information on an item.`<br>
+**Usage:** `/iteminfo <item id>`<br>
+**Aliases:**<br>
+\- `ii`<br>
+**Permissions:**<br>
+\- `essentials.command.iteminfo`<br>
 
 ---
 <a name="jump"></a>
-**Name:** jump  
-**Description:** `Teleport to a position that you are looking towards.`  
-**Usage:** `/jump <max_distance>`  
-**Permissions:**  
- \- `essentials.command.jump`  
+**Name:** jump<br>
+**Description:** `Teleport to a position that you are looking towards.`<br>
+**Usage:** `/jump <max_distance>`<br>
+**Permissions:**<br>
+\- `essentials.command.jump`<br>
 
 ---
 <a name="kickall"></a>
-**Name:** kickall  
-**Description:** `Kick all players`  
-**Usage:** `/kickall <reason>`  
-**Permissions:**  
- \- `essentials.command.kickall`  
+**Name:** kickall<br>
+**Description:** `Kick all players`<br>
+**Usage:** `/kickall <reason>`<br>
+**Permissions:**<br>
+\- `essentials.command.kickall`<br>
 
 ---
 <a name="kill"></a>
-**Name:** kill  
-**Description:** `Kill a player`  
-**Usage:** `/kill [player/*]`  
-**Permissions:**  
- \- `essentials.command.kill`  
+**Name:** kill<br>
+**Description:** `Kill a player`<br>
+**Usage:** `/kill [player/*]`<br>
+**Permissions:**<br>
+\- `essentials.command.kill`<br>
 
 ---
 <a name="killanimals"></a>
-**Name:** killanimals  
-**Description:** `Kill all animals`  
-**Usage:** `/killanimals`  
-**Aliases:**  
- \- `clearanimals`  
-**Permissions:**  
- \- `essentials.command.killanimals`  
+**Name:** killanimals<br>
+**Description:** `Kill all animals`<br>
+**Aliases:**<br>
+\- `clearanimals`<br>
+**Permissions:**<br>
+\- `essentials.command.killanimals`<br>
 
 ---
 <a name="killzombies"></a>
-**Name:** killzombies  
-**Description:** `Kill all zombies`  
-**Usage:** `/killzombies`  
-**Aliases:**  
- \- `clearzombies`  
-**Permissions:**  
- \- `essentials.command.killzombies`  
+**Name:** killzombies<br>
+**Description:** `Kill all zombies`<br>
+**Aliases:**<br>
+\- `clearzombies`<br>
+**Permissions:**<br>
+\- `essentials.command.killzombies`<br>
 
 ---
 <a name="kit"></a>
-**Name:** kit  
-**Description:** `Get a kit`  
-**Usage:** `/kit [kit_name] <player | *>`  
-**Permissions:**  
- \- `essentials.command.kit`  
+**Name:** kit<br>
+**Description:** `Get a kit`<br>
+**Usage:** `/kit [kit_name] <player | *>`<br>
+**Permissions:**<br>
+\- `essentials.command.kit`<br>
 
 ---
 <a name="kits"></a>
-**Name:** kits  
-**Description:** `View available kits`  
-**Usage:** `/kits`  
-**Permissions:**  
- \- `essentials.command.kits`  
+**Name:** kits<br>
+**Description:** `View available kits`<br>
+**Permissions:**<br>
+\- `essentials.command.kits`<br>
 
 ---
 <a name="maxskills"></a>
-**Name:** maxskills  
-**Description:** `Set to max level all of your/player skills`  
-**Usage:** `/maxskills <overpower[true|false]> <player | *>`  
-**Permissions:**  
- \- `essentials.command.maxskills`  
+**Name:** maxskills<br>
+**Description:** `Set to max level all of your/player skills`<br>
+**Usage:** `/maxskills <overpower[true|false]> <player | *>`<br>
+**Permissions:**<br>
+\- `essentials.command.maxskills`<br>
 
 ---
 <a name="online"></a>
-**Name:** online  
-**Description:** `View the number of online players`  
-**Usage:** `/online`  
-**Permissions:**  
- \- `essentials.command.online`  
+**Name:** online<br>
+**Description:** `View the number of online players`<br>
+**Permissions:**<br>
+\- `essentials.command.online`<br>
 
 ---
 <a name="ping"></a>
-**Name:** ping  
-**Description:** `View your/player ping`  
-**Usage:** `/ping <player>`  
-**Permissions:**  
- \- `essentials.command.ping`  
+**Name:** ping<br>
+**Description:** `View your/player ping`<br>
+**Usage:** `/ping <player>`<br>
+**Permissions:**<br>
+\- `essentials.command.ping`<br>
 
 ---
 <a name="poll"></a>
-**Name:** poll  
-**Description:** `Start/Stop a poll`  
-**Usage:** `/poll [start | stop | list | info]`  
-**Permissions:**  
- \- `essentials.command.poll`  
+**Name:** poll<br>
+**Description:** `Start/Stop a poll`<br>
+**Usage:** `/poll [start | stop | list | info]`<br>
+**Permissions:**<br>
+\- `essentials.command.poll`<br>
 
 ---
 <a name="position"></a>
-**Name:** position  
-**Description:** `View your/another player position.`  
-**Usage:** `/position <player>`  
-**Aliases:**  
- \- `pos`  
- \- `coords`  
-**Permissions:**  
- \- `essentials.command.position`  
+**Name:** position<br>
+**Description:** `View your/another player position.`<br>
+**Usage:** `/position <player>`<br>
+**Aliases:**<br>
+\- `pos`<br>
+\- `coords`<br>
+**Permissions:**<br>
+\- `essentials.command.position`<br>
 
 ---
 <a name="pvp"></a>
-**Name:** pvp  
-**Description:** `Enable or disable server pvp.`  
-**Usage:** `/pvp [on|off]`  
-**Permissions:**  
- \- `essentials.command.pvp`  
+**Name:** pvp<br>
+**Description:** `Enable or disable server pvp.`<br>
+**Usage:** `/pvp [on|off]`<br>
+**Permissions:**<br>
+\- `essentials.command.pvp`<br>
 
 ---
 <a name="refuelgenerator"></a>
-**Name:** refuelgenerator  
-**Description:** `Refuel generators in specific radius (default 20).`  
-**Usage:** `/refuelgenerator <radius> <percentage>`  
-**Aliases:**  
- \- `refuelgen`  
-**Permissions:**  
- \- `essentials.command.refuelgenerator`  
+**Name:** refuelgenerator<br>
+**Description:** `Refuel generators in specific radius (default 20).`<br>
+**Usage:** `/refuelgenerator <radius> <percentage>`<br>
+**Aliases:**<br>
+\- `refuelgen`<br>
+**Permissions:**<br>
+\- `essentials.command.refuelgenerator`<br>
 
 ---
 <a name="refuelvehicle"></a>
-**Name:** refuelvehicle  
-**Description:** `Refuel current/all vehicles`  
-**Usage:** `/refuelvehicle <all>`  
-**Aliases:**  
- \- `refuel`  
-**Permissions:**  
- \- `essentials.command.refuelvehicle`  
+**Name:** refuelvehicle<br>
+**Description:** `Refuel current/all vehicles`<br>
+**Usage:** `/refuelvehicle <all>`<br>
+**Aliases:**<br>
+\- `refuel`<br>
+**Permissions:**<br>
+\- `essentials.command.refuelvehicle`<br>
 
 ---
 <a name="repair"></a>
-**Name:** repair  
-**Description:** `Repair all items in your inventory.`  
-**Usage:** `/repair`  
-**Aliases:**  
- \- `fix`  
-**Permissions:**  
- \- `essentials.command.repair`  
+**Name:** repair<br>
+**Description:** `Repair all items in your inventory.`<br>
+**Aliases:**<br>
+\- `fix`<br>
+**Permissions:**<br>
+\- `essentials.command.repair`<br>
 
 ---
 <a name="repairvehicle"></a>
-**Name:** repairvehicle  
-**Description:** `Repair current/all vehicle`  
-**Usage:** `/repairvehicle <all>`  
-**Aliases:**  
- \- `repairveh`  
- \- `repv`  
-**Permissions:**  
- \- `essentials.command.repairvehicle`  
+**Name:** repairvehicle<br>
+**Description:** `Repair current/all vehicle`<br>
+**Usage:** `/repairvehicle <all>`<br>
+**Aliases:**<br>
+\- `repairveh`<br>
+\- `repv`<br>
+**Permissions:**<br>
+\- `essentials.command.repairvehicle`<br>
 
 ---
 <a name="reply"></a>
-**Name:** reply  
-**Description:** `Reply to the most recent private message`  
-**Usage:** `/reply [message]`  
-**Aliases:**  
- \- `r`  
-**Permissions:**  
- \- `essentials.command.reply`  
+**Name:** reply<br>
+**Description:** `Reply to the most recent private message`<br>
+**Usage:** `/reply [message]`<br>
+**Aliases:**<br>
+\- `r`<br>
+**Permissions:**<br>
+\- `essentials.command.reply`<br>
 
 ---
 <a name="requesturl"></a>
-**Name:** requesturl  
-**Description:** `Request player to open an URL.`  
-**Usage:** `/requesturl [player/*] [message] [url]`  
-**Aliases:**  
- \- `requrl`  
-**Permissions:**  
- \- `essentials.command.requesturl`  
+**Name:** requesturl<br>
+**Description:** `Request player to open an URL.`<br>
+**Usage:** `/requesturl [player/*] [message] [url]`<br>
+**Aliases:**<br>
+\- `requrl`<br>
+**Permissions:**<br>
+\- `essentials.command.requesturl`<br>
 
 ---
 <a name="resetplayer"></a>
-**Name:** resetplayer  
-**Description:** `Reset all player data.`  
-**Usage:** `/resetplayer [player/playerid]`  
-**Permissions:**  
- \- `essentials.command.resetplayer`  
+**Name:** resetplayer<br>
+**Description:** `Reset all player data.`<br>
+**Usage:** `/resetplayer [player/playerid]`<br>
+**Permissions:**<br>
+\- `essentials.command.resetplayer`<br>
 
 ---
 <a name="respawnanimals"></a>
-**Name:** respawnanimals  
-**Description:** `Respawn all animals`  
-**Usage:** `/respawnanimals`  
-**Permissions:**  
- \- `essentials.command.respawnanimals`  
+**Name:** respawnanimals<br>
+**Description:** `Respawn all animals`<br>
+**Permissions:**<br>
+\- `essentials.command.respawnanimals`<br>
 
 ---
 <a name="respawnitems"></a>
-**Name:** respawnitems  
-**Description:** `Respawn all items.`  
-**Usage:** `/respawnitems`  
-**Permissions:**  
- \- `essentials.command.respawnitems`  
+**Name:** respawnitems<br>
+**Description:** `Respawn all items.`<br>
+**Permissions:**<br>
+\- `essentials.command.respawnitems`<br>
 
 ---
 <a name="respawnvehicles"></a>
-**Name:** respawnvehicles  
-**Description:** `Respawn all vehicles.`  
-**Usage:** `/respawnvehicles <maximum>`  
-**Permissions:**  
- \- `essentials.command.respawnvehicles`  
+**Name:** respawnvehicles<br>
+**Description:** `Respawn all vehicles.`<br>
+**Usage:** `/respawnvehicles <maximum>`<br>
+**Permissions:**<br>
+\- `essentials.command.respawnvehicles`<br>
 
 ---
 <a name="respawnzombies"></a>
-**Name:** respawnzombies  
-**Description:** `Respawn all zombies`  
-**Usage:** `/respawnzombies`  
-**Permissions:**  
- \- `essentials.command.respawnzombies`  
+**Name:** respawnzombies<br>
+**Description:** `Respawn all zombies`<br>
+**Permissions:**<br>
+\- `essentials.command.respawnzombies`<br>
 
 ---
 <a name="setwarp"></a>
-**Name:** setwarp  
-**Description:** `Set a warp.`  
-**Usage:** `/setwarp [warp_name] <x> <y> <z>`  
-**Permissions:**  
- \- `essentials.command.setwarp`  
+**Name:** setwarp<br>
+**Description:** `Set a warp.`<br>
+**Usage:** `/setwarp [warp_name] <x> <y> <z>`<br>
+**Permissions:**<br>
+\- `essentials.command.setwarp`<br>
 
 ---
 <a name="shutdown"></a>
-**Name:** shutdown  
-**Description:** `Shutdown server`  
-**Usage:** `/shutdown <delay in seconds> <reason>`  
-**Aliases:**  
- \- `stop`  
-**Permissions:**  
- \- `essentials.command.shutdown`  
+**Name:** shutdown<br>
+**Description:** `Shutdown server`<br>
+**Usage:** `/shutdown <delay in seconds> <reason>`<br>
+**Aliases:**<br>
+\- `stop`<br>
+**Permissions:**<br>
+\- `essentials.command.shutdown`<br>
 
 ---
 <a name="skill"></a>
-**Name:** skill  
-**Description:** `Edit skill of a player|you`  
-**Usage:** `/skill [skill] [value|max] or [player|*] [skill] [value|max]`  
-**Permissions:**  
- \- `essentials.command.skill`  
+**Name:** skill<br>
+**Description:** `Edit skill of a player|you`<br>
+**Usage:** `/skill [skill] [value|max] or [player|*] [skill] [value|max]`<br>
+**Permissions:**<br>
+\- `essentials.command.skill`<br>
 
 ---
 <a name="spawnitem"></a>
-**Name:** spawnitem  
-**Description:** `Spawn an item at given position`  
-**Usage:** `/spawnitem [item] <amount> <x> <y> <z>`  
-**Aliases:**  
- \- `dropitem`  
-**Permissions:**  
- \- `essentials.command.spawnitem`  
+**Name:** spawnitem<br>
+**Description:** `Spawn an item at given position`<br>
+**Usage:** `/spawnitem [item] <amount> <x> <y> <z>`<br>
+**Aliases:**<br>
+\- `dropitem`<br>
+**Permissions:**<br>
+\- `essentials.command.spawnitem`<br>
 
 ---
 <a name="spawnvehicle"></a>
-**Name:** spawnvehicle  
-**Description:** `Spawn a vehicle on player's/given position`  
-**Usage:** `/spawnvehicle [id] [player] or [x] [y] [z]`  
-**Aliases:**  
- \- `spawnveh`  
-**Permissions:**  
- \- `essentials.command.spawnvehicle`  
+**Name:** spawnvehicle<br>
+**Description:** `Spawn a vehicle on player's/given position`<br>
+**Usage:** `/spawnvehicle [id] [player] or [x] [y] [z]`<br>
+**Aliases:**<br>
+\- `spawnveh`<br>
+**Permissions:**<br>
+\- `essentials.command.spawnvehicle`<br>
 
 ---
 <a name="spypm"></a>
-**Name:** spypm  
-**Description:** `Allows you to see private messages.`  
-**Usage:** `/spypm`  
-**Permissions:**  
- \- `essentials.command.spypm`  
+**Name:** spypm<br>
+**Description:** `Allows you to see private messages.`<br>
+**Permissions:**<br>
+\- `essentials.command.spypm`<br>
 
 ---
 <a name="sudo"></a>
-**Name:** sudo  
-**Description:** `Make player or console execute a command`  
-**Usage:** `/sudo [player/*/*console*/]`  
-**Permissions:**  
- \- `essentials.command.sudo`  
+**Name:** sudo<br>
+**Description:** `Make player or console execute a command`<br>
+**Usage:** `/sudo [player/*/*console*/]`<br>
+**Permissions:**<br>
+\- `essentials.command.sudo`<br>
 
 ---
 <a name="suicide"></a>
-**Name:** suicide  
-**Description:** `Kill yourself`  
-**Usage:** `/suicide`  
-**Permissions:**  
- \- `essentials.command.suicide`  
+**Name:** suicide<br>
+**Description:** `Kill yourself`<br>
+**Permissions:**<br>
+\- `essentials.command.suicide`<br>
 
 ---
 <a name="systemtime"></a>
-**Name:** systemtime  
-**Description:** `Show system time.`  
-**Usage:** `/systemtime`  
-**Aliases:**  
- \- `stime`  
-**Permissions:**  
- \- `essentials.command.systemtime`  
+**Name:** systemtime<br>
+**Description:** `Show system time.`<br>
+**Aliases:**<br>
+\- `stime`<br>
+**Permissions:**<br>
+\- `essentials.command.systemtime`<br>
 
 ---
 <a name="tell"></a>
-**Name:** tell  
-**Description:** `Send private message to a player`  
-**Usage:** `/tell [player] [message]`  
-**Aliases:**  
- \- `msg`  
- \- `pm`  
-**Permissions:**  
- \- `essentials.command.tell`  
+**Name:** tell<br>
+**Description:** `Send private message to a player`<br>
+**Usage:** `/tell [player] [message]`<br>
+**Aliases:**<br>
+\- `msg`<br>
+\- `pm`<br>
+**Permissions:**<br>
+\- `essentials.command.tell`<br>
 
 ---
 <a name="tellraw"></a>
-**Name:** tellraw  
-**Description:** `Send raw message to a player.`  
-**Usage:** `/tellraw [player/*console*] [message]`  
-**Permissions:**  
- \- `essentials.command.tellraw`  
+**Name:** tellraw<br>
+**Description:** `Send raw message to a player.`<br>
+**Usage:** `/tellraw [player/*console*] [message]`<br>
+**Permissions:**<br>
+\- `essentials.command.tellraw`<br>
 
 ---
 <a name="tp"></a>
-**Name:** tp  
-**Description:** `Teleport to a player or place.`  
-**Usage:** `/tp [player|place|x y z] or [player] [player|place|x y z]`  
-**Permissions:**  
- \- `essentials.command.tp`  
+**Name:** tp<br>
+**Description:** `Teleport to a player or place.`<br>
+**Usage:** `/tp [player|place|x y z] or [player] [player|place|x y z]`<br>
+**Permissions:**<br>
+\- `essentials.command.tp`<br>
 
 ---
 <a name="tpa"></a>
-**Name:** tpa  
-**Usage:** `/tpa [player/accept/deny/cancel]`  
-**Permissions:**  
- \- `essentials.command.tpa`  
- \- `essentials.command.tpa.send`  
- \- `essentials.command.tpa.accept`  
- \- `essentials.command.tpa.deny`  
- \- `essentials.command.tpa.cancel`  
+**Name:** tpa<br>
+**Usage:** `/tpa [player/accept/deny/cancel]`<br>
+**Permissions:**<br>
+\- `essentials.command.tpa`<br>
+\- `essentials.command.tpa.send`<br>
+\- `essentials.command.tpa.accept`<br>
+\- `essentials.command.tpa.deny`<br>
+\- `essentials.command.tpa.cancel`<br>
 
 ---
 <a name="tpall"></a>
-**Name:** tpall  
-**Description:** `Teleport all players to a player/position`  
-**Usage:** `/tpall [player/x y z]`  
-**Permissions:**  
- \- `essentials.command.tpall`  
+**Name:** tpall<br>
+**Description:** `Teleport all players to a player/position`<br>
+**Usage:** `/tpall [player/x y z]`<br>
+**Permissions:**<br>
+\- `essentials.command.tpall`<br>
 
 ---
 <a name="tps"></a>
-**Name:** tps  
-**Description:** `Show tps.`  
-**Usage:** `/tps`  
-**Permissions:**  
- \- `essentials.command.tps`  
+**Name:** tps<br>
+**Description:** `Show tps.`<br>
+**Permissions:**<br>
+\- `essentials.command.tps`<br>
 
 ---
 <a name="unfreeze"></a>
-**Name:** unfreeze  
-**Description:** `Unfreeze a player/everyone`  
-**Usage:** `/unfreeze [player/*]`  
-**Permissions:**  
- \- `essentials.command.unfreeze`  
+**Name:** unfreeze<br>
+**Description:** `Unfreeze a player/everyone`<br>
+**Usage:** `/unfreeze [player/*]`<br>
+**Permissions:**<br>
+\- `essentials.command.unfreeze`<br>
 
 ---
 <a name="vehicle"></a>
-**Name:** vehicle  
-**Usage:** `/vehicle [vehicle] or [player|* = all] [vehicle]`  
-**Aliases:**  
- \- `v`  
-**Permissions:**  
- \- `essentials.command.vehicle`  
+**Name:** vehicle<br>
+**Description:** ``<br>
+**Usage:** `/vehicle [vehicle] or [player|* = all] [vehicle]`<br>
+**Aliases:**<br>
+\- `v`<br>
+**Permissions:**<br>
+\- `essentials.command.vehicle`<br>
 
 ---
 <a name="vehiclefeatures"></a>
-**Name:** vehiclefeatures  
-**Description:** `Vehicle features`  
-**Usage:** `/vehiclefeatures [autorefuel | autorepair | all] [on|off]`  
-**Aliases:**  
- \- `vehfeatures`  
- \- `vf`  
-**Permissions:**  
- \- `essentials.command.vehiclefeatures`  
+**Name:** vehiclefeatures<br>
+**Description:** `Vehicle features`<br>
+**Usage:** `/vehiclefeatures [autorefuel | autorepair | all] [on|off]`<br>
+**Aliases:**<br>
+\- `vehfeatures`<br>
+\- `vf`<br>
+**Permissions:**<br>
+\- `essentials.command.vehiclefeatures`<br>
 
 ---
 <a name="vote"></a>
-**Name:** vote  
-**Description:** `Vote in a poll`  
-**Usage:** `/vote [yes/no] [poll_name]`  
-**Permissions:**  
- \- `essentials.command.vote`  
+**Name:** vote<br>
+**Description:** `Vote in a poll`<br>
+**Usage:** `/vote [yes/no] [poll_name]`<br>
+**Permissions:**<br>
+\- `essentials.command.vote`<br>
 
 ---
 <a name="warp"></a>
-**Name:** warp  
-**Description:** `Teleport you to given warp.`  
-**Usage:** `/warp [warp_name]`  
-**Permissions:**  
- \- `essentials.command.warp`  
+**Name:** warp<br>
+**Description:** `Teleport you to given warp.`<br>
+**Usage:** `/warp [warp_name]`<br>
+**Permissions:**<br>
+\- `essentials.command.warp`<br>
 
 ---
 <a name="warps"></a>
-**Name:** warps  
-**Description:** `View available warps`  
-**Usage:** `/warps`  
-**Permissions:**  
- \- `essentials.command.warps`  
+**Name:** warps<br>
+**Description:** `View available warps`<br>
+**Permissions:**<br>
+\- `essentials.command.warps`<br>
 
 ---
