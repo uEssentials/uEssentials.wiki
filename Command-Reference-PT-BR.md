@@ -1,15 +1,10 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 21/12/2016 18:30:14).**
+> **DICA**: Use **Ctrl + F _(⌘ + F no mac)_** para encontrar um comando específico.
 
 
-***
-
-> **TIP**: Use **Ctrl + F _(⌘ + F on mac)_** to find a specific command, or use Quick Links below.
+**Sintaxe dos argumentos: ```<opcional> [requerido]```**
 
 
-**Argument syntax: ```<optional> [required]```**
-
-
-## Quick links:
+## Links Rápidos:
  * [Ascend](#ascend)  
  * [Back](#back)  
  * [Boom](#boom)  
