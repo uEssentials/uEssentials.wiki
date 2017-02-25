@@ -22,6 +22,10 @@ Consider using this site to check if your configuration is valid. http://www.jso
         "Amount": 1            // Amount of item, if not present, it set to 1
       },
       {
+        "Id": 28,
+        "FuelPercentage": 50   // For Gan Can's (28 and 1440)
+      },
+      {
         "Id": 2,
         "Durability": 100,
         "Amount": 2
