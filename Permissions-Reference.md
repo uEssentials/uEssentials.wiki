@@ -35,7 +35,6 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.item.other			| Allow use of `/item <player>`.
   essentials.command.maxskills.other		| Allow use of `/maxskills ... <player>`.
 
-<a name="kits"></a>
 | Custom Access					|  
 | :------					| -------
   essentials.kit.\<kit_name\>			| Allow use of a specific kit.
