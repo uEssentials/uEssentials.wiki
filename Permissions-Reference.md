@@ -48,6 +48,7 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.vehiclefeatures.autorepair | Allow use of `/vehiclefeatures autorepair`
   essentials.command.vehiclefeatures.autorefuel | Allow use of `/vehiclefeatures autorefuel`
   essentials.command.vehiclefeatures.all        | Allow use of `/vehiclefeatures all`
+  essentials.command.maxskills.overpower        | Allow use of `/maxskills true` (overpower mode)
 
 | Passive Abilities				|  
 | :------					| -------
