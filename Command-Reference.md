@@ -1,4 +1,4 @@
-> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 21/12/2016 19:11:06).**
+> **COLLABORATORS: Please, do not edit this page by hand, this was automatically generated (on 31/05/2017 14:31:46).**
 
 
 ***
@@ -46,6 +46,7 @@
  * [Repair](#repair)  
  * [Repairvehicle](#repairvehicle)  
  * [Reply](#reply)  
+ * [Reputation](#reputation)  
  * [Requesturl](#requesturl)  
  * [Resetplayer](#resetplayer)  
  * [Respawnanimals](#respawnanimals)  
@@ -109,7 +110,7 @@
 <a name="clear"></a>
 **Name:** clear<br>
 **Description:** `Clear things`<br>
-**Usage:** `/clear [i = items, v = vehicles, ev = empty vehicles] <distance>`<br>
+**Usage:** `/clear [i = items, ev = empty vehicles] <distance>`<br>
 **Permissions:**<br>
 \- `essentials.command.clear`<br>
 
@@ -410,6 +411,16 @@
 \- `r`<br>
 **Permissions:**<br>
 \- `essentials.command.reply`<br>
+
+---
+<a name="reputation"></a>
+**Name:** reputation<br>
+**Description:** `Give reputation to you/player`<br>
+**Usage:** `/reputation [amount] <target/*>`<br>
+**Aliases:**<br>
+\- `rep`<br>
+**Permissions:**<br>
+\- `essentials.command.reputation`<br>
 
 ---
 <a name="requesturl"></a>

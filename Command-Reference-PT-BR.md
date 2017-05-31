@@ -41,6 +41,7 @@
  * [Repair](#repair)  
  * [Repairvehicle](#repairvehicle)  
  * [Reply](#reply)  
+ * [Reputation](#reputation)  
  * [Requesturl](#requesturl)  
  * [Resetplayer](#resetplayer)  
  * [Respawnanimals](#respawnanimals)  
@@ -104,7 +105,7 @@
 <a name="clear"></a>
 **Nome:** clear<br>
 **Descrição:** `Clear things`<br>
-**Uso correto:** `/clear [i = items, v = vehicles, ev = empty vehicles] <distance>`<br>
+**Uso correto:** `/clear [i = items, ev = empty vehicles] <distance>`<br>
 **Permissões:**<br>
 \- `essentials.command.clear`<br>
 
@@ -405,6 +406,16 @@
 \- `r`<br>
 **Permissões:**<br>
 \- `essentials.command.reply`<br>
+
+---
+<a name="reputation"></a>
+**Nome:** reputation<br>
+**Descrição:** `Give reputation to you/player`<br>
+**Uso correto:** `/reputation [amount] <target/*>`<br>
+**Atalhos:**<br>
+\- `rep`<br>
+**Permissões:**<br>
+\- `essentials.command.reputation`<br>
 
 ---
 <a name="requesturl"></a>
