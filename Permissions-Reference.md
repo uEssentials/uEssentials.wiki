@@ -34,6 +34,7 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.dropkit.other		| Allow use of `/dropkit <player>`.
   essentials.command.item.other			| Allow use of `/item <player>`.
   essentials.command.maxskills.other		| Allow use of `/maxskills ... <player>`.
+  essentials.command.experience.other		| Allow use of `/experience ... <player>`.
 
 <a name="kits"></a>  
 
@@ -49,6 +50,8 @@ _Please note that this page is under construction; this list is not yet complete
   essentials.command.vehiclefeatures.autorefuel | Allow use of `/vehiclefeatures autorefuel`
   essentials.command.vehiclefeatures.all        | Allow use of `/vehiclefeatures all`
   essentials.command.maxskills.overpower        | Allow use of `/maxskills true` (overpower mode)
+  essentials.command.experience.all             | Allow use of `/experience ... *`.
+  essentials.command.maxskills.all             | Allow use of `/maxskills ... *`.
 
 | Passive Abilities				|  
 | :------					| -------
