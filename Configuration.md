@@ -1,4 +1,4 @@
-**You can reload config using `/ess reload config`.**       
+**You can reload config using `/ess reload config`.** (Note: Some settings cannot be applied using `/ess reload config`, you'll need to use `/rocket reload` instead)       
 
 ```java
 {
