@@ -1,6 +1,6 @@
 Consider using this site to check if your configuration is valid. http://www.jsonschemavalidator.net/
 
-#### If you are not familiar with JSON you can try to use `/createkit` and `/editkit` to create your kits. See how it's done [HERE](#create-kits-using-createkit-and-editkit)
+#### If you are not familiar with JSON you can try to use `/createkit` and `/editkit` to create your kits. See how to do that [HERE](#create-kits-using-createkit-and-editkit)
 
 ---
 
