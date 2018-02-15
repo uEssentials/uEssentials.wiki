@@ -19,8 +19,8 @@ Consider using this site to check if your configuration is valid. http://www.jso
         "Vehicle": 92          // Vehicle item
       },
       {
-        "Id": 16,              // Id of item
-        "Durability": 100,     // Durability of item, if not present, it set to 100
+        "Id": 16,              // Id of the item
+        "Durability": 100,     // Durability of the item, if not present, it set to 100
         "Amount": 1            // Amount of item, if not present, it set to 1
       },
       {
@@ -33,7 +33,7 @@ Consider using this site to check if your configuration is valid. http://www.jso
         "Amount": 2
       },
       {                        // Example of Weapon item, you can also add Tactical
-        "Barrel": {            // The valid attachments are: Barrel, Sight, Tactical, 
+        "Barrel": {            // Valid attachments are: Barrel, Sight, Tactical, 
           "AttachmentId": 7,   // Grip & Magazine
           "Durability": 100
         },
@@ -53,7 +53,7 @@ Consider using this site to check if your configuration is valid. http://www.jso
           "AttachmentId": 151,
           "Durability": 100
         },
-        "FireMode": "BURST",    // The valid firemodes are: AUTO, SAFETY, BURST & SEMI
+        "FireMode": "BURST",    // Valid firemodes are: AUTO, SAFETY, BURST & SEMI
         "Ammo": 30,
         "Id": 4,
         "Durability": 100,
@@ -63,7 +63,7 @@ Consider using this site to check if your configuration is valid. http://www.jso
     "Cost": 0.0,                 // Cost per use.
     "Cooldown": 120,             // Cooldown (in seconds)
     "ResetCooldownWhenDie": true // Determine if the current cooldown will be 
-  }                              // 'removed' when player die
+  }                              // 'removed' when the player dies
 ]
 ```
 
