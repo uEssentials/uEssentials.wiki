@@ -1,5 +1,7 @@
 Consider using this site to check if your configuration is valid. http://www.jsonschemavalidator.net/
 
+#### If you are not familiar with JSON you can try to use `/createkit` and `/editkit` to create your kits. See how it's done [HERE](#create-kits-using-createkit-and-editkit)
+
 ---
 
 ```java
@@ -64,3 +66,30 @@ Consider using this site to check if your configuration is valid. http://www.jso
   }                              // 'removed' when player die
 ]
 ```
+
+## Create kits using `/createkit` and `/editkit`:
+
+#### Let's say we wanna create a kit that has a police car, 1000 exp and a Maplestrike.
+***First we create a kit the kit using `/createkit`. I'll call it coolkit***
+```
+ckit coolkit
+```
+
+***Then we add a police car to it***  
+```
+ekit coolkit additem vehicle 33
+```
+
+***And 1000 exp***
+```
+ekit coolkit additem xp 1000
+```
+
+***And a Maplestrike***
+```
+ekit coolkit additem normal maplestrike
+```
+
+***And that's all. It was simple, wasn't it?***   
+***You can also create a kit in-game, you just need to add the items you want to you inventory
+then use `/ckit [kit name]`***
