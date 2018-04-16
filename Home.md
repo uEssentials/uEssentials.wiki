@@ -6,5 +6,5 @@
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 
 #### Português (Brasil)
-| [Commands](https://github.com/uEssentials/uEssentials/wiki/Command-Reference-PT-BR) | [FAQ](https://github.com/uEssentials/uEssentials/wiki/FAQ-PT-BR) |
+| [Comandos](https://github.com/uEssentials/uEssentials/wiki/Command-Reference-PT-BR) | [FAQ](https://github.com/uEssentials/uEssentials/wiki/FAQ-PT-BR) |
 |:----------:|:----------:|
