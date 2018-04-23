@@ -1,6 +1,6 @@
 Considere usar este site http://www.jsonschemavalidator.net/ para verificar se a sintaxe do arquivo está correta.
 
-#### Se você não é familiar com o JSON, você pode usar os comandos `/createkit` e `/editkit` para criar seus kits. Veja como fazer isso [AQUI](#create-kits-using-createkit-and-editkit).
+#### Se você não é familiar com o JSON, você pode usar os comandos `/createkit` e `/editkit` para criar seus kits. Veja como fazer isso [AQUI](#criando-kits-usando-createkit-e-editkit).
 
 ---
 
@@ -67,29 +67,29 @@ Considere usar este site http://www.jsonschemavalidator.net/ para verificar se a
 ]
 ```
 
-## Create kits using `/createkit` and `/editkit`:
+## Criando kits usando `/createkit` e `/editkit`:
 
-#### Let's say we wanna create a kit that has a police car, 1000 exp and a Maplestrike.
-***First we create a kit the kit using `/createkit`. I'll call it coolkit***
+#### Digamos que queremos criar um kit que contenha um Carro de Polícia, 1000 de experiência e uma Maplestrike.
+***Primeiro, criamos o kit utilizando o comando`/createkit`. Criaremos um kit chamado `kitlegal` para exemplicar.***
 ```
-ckit coolkit
-```
-
-***Then we add a police car to it***  
-```
-ekit coolkit additem vehicle 33
+ckit kitlegal
 ```
 
-***And 1000 exp***
+**Para adicionar o carro de policia \-- ou um veículo qualquer \-- basta executar o seguinte comando:**  
+```
+ekit kitlegal additem vehicle 33
+```
+Onde `kitlegal` é o nome do kit que você criou e `33` é o ID do carro que deseja adicionar.
+
+***Agora iremos adicionar 1000 de experiência:***
 ```
 ekit coolkit additem xp 1000
 ```
 
-***And a Maplestrike***
+***E por final adicionaremos uma Maplestrike***
 ```
 ekit coolkit additem normal maplestrike
 ```
 
-***And that's all. It was simple, wasn't it?***   
-***You can also create a kit in-game, you just need to add the items you want to you inventory
-then use `/ckit [kit name]`***
+***E isso é tudo! Fácil, não?***   
+***Você também pode criar kits dentro do jogo. Basta adicionar os items que você deseja ao seu inventário e então executar o comando `/createkit nome do kit`***
