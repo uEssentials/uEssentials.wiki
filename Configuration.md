@@ -43,6 +43,10 @@
     "RefuelPercentage": 20,
     "RepairPercentage": 70
   },
+  "ItemFeatures": {
+    "ReloadPercentage": 80,
+    "RepairPercentage": 80
+  },
   "Kit": {
     "ShowCost": true,
     "ShowCostIfZero": false,
@@ -113,6 +117,13 @@
          "kit"
      ]
   */
-  "DisabledCommands": []
+  "DisabledCommands": [],
+  /* 
+     uEssentials does not override commands from other plugins, so if you wan't uEssentials to do that, 
+     you'll need to specify the name of the command here.
+
+     e.g: "CommandsToOverride": [ "tpa" ]
+  */
+  "CommandsToOverride": []
 }
 ```
